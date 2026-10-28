@@ -481,22 +481,28 @@ def summarize_results(df, prep=None):
     oacc = ((n1*acc1)+(n2*acc2))/(n1+n2)
     print(f"{label}: acc={oacc*100.0:.1f}% (N={n1+n2}); acc={acc1*100.0:.2f}% (P1;N={n1}); acc={acc2*100.0:.2f}% (P2;N={n2}); ")
 
-def show_results(input_file, output_file, datadir):
+def merge_results(input_file, output_file, dropcols=['sentence_text', 'X', 'P1', 'Y', 'P2', 'Z', 'context'], preprels=None):
     devsrc = pd.read_csv(input_file)
     devres = load_results(output_file, drop_columns=[], index="annidx")
-    dropcols = ['sentence_text', 'X', 'P1', 'Y', 'P2', 'Z', 'context']
+    if preprels is not None:
+        devres  = fill_choices(devres, response_mapper=preprels)
+    
     cols2drop = [col for col in dropcols if col in devres.columns]
-    preprels = load_relations(f"{datadir}/preprels.json")
-    devres  = fill_choices(devres, response_mapper=preprels)
     devres  = devres.drop(columns=cols2drop)
     devres  = collate_results(devres)                    
     dev  = devres.join(devsrc)
     cleaned = (dev['matters'].isin(['N','Y'])) & (dev['p1_relation'].notnull()) & (dev['p2_relation'].notnull()) & \
         (dev['p1_relation']!='Error') & (dev['p2_relation']!='Error') & (dev['attachment_or_justification']!='Error') 
     dev = dev[cleaned]
+    return dev    
+
+def show_results(input_file, output_file, datadir):
+    preprels = load_relations(f"{datadir}/preprels.json")
+    dev = merge_results(input_file, output_file, preprels=preprels)
     for prep in preprels:
         summarize_results(dev, prep=prep)
     summarize_results(dev)
+    return dev
 
 def main():
 
