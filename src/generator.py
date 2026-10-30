@@ -52,6 +52,19 @@ class Generator():
                 print(f"{response}")
             yield source_dict
 
+    def make_deterministic(self, seed=917716873):
+        np.random.seed(seed)
+        torch.manual_seed(seed)
+        torch.cuda.manual_seed_all(seed)
+        # Force CUBLAS to use deterministic algorithms
+        os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
+        # Silence warnings that temperature and top_p will be ignored 
+        # (when setting do_sample=False in call)
+        #os.environ["TRANSFORMERS_VERBOSITY"] = "error"
+        torch.use_deterministic_algorithms(True, warn_only=True)
+        # Hugging Face specific seed utility
+        transformers.set_seed(seed)
+
     def process(self, source_dict={}):
         pass
 
@@ -63,6 +76,7 @@ class ModelGenerator(Generator):
 
     def __init__(self, model_name="Model"):
         self.model_name = model_name
+        self.make_deterministic()
         self.initialize()
 
     def process(self, source_dict={}, response=None):
@@ -86,8 +100,12 @@ class Llama3Generator(ModelGenerator):
         self.model.to(device)
 
         # Create a new pipeline with the quantized model
-        self.pipe = pipeline("text-generation", model=self.model, tokenizer=self.tokenizer, model_kwargs={"torch_dtype": torch.bfloat16}, 
-            device=0 if device == "cuda" else -1)
+        self.pipe = pipeline("text-generation", 
+            model=self.model, 
+            tokenizer=self.tokenizer, 
+            model_kwargs={"torch_dtype": torch.bfloat16}, 
+            device=0 if device == "cuda" else -1
+        )
 
     def process(self, source_dict={}):
         if 'prompt' not in source_dict:
@@ -98,15 +116,20 @@ class Llama3Generator(ModelGenerator):
             context = source_dict['context']
         else:
             context = []
-        # BAD HARD-CODING
-            #context = "Choose from the following options. "
         if len(context)==0:
             input_text = f"{prompt}"
         else:
-            #input_text = f"{context} {prompt}"
             input_text = [{"role": "system", "content": context}, {"role": "user", "content": prompt}]
 
-        output_text = self.pipe(input_text)[0]["generated_text"]
+        outputs = self.pipe(
+            input_text, 
+            do_sample=False, 
+            temperature=None,
+            top_p=1.0
+        )
+        #output_text = self.pipe(input_text, 
+        #    )[0]["generated_text"]
+        output_text = outputs[0]["generated_text"]
         if len(output_text)==0:
             print(f"(No response from {self.model_name})")
             return output_text
