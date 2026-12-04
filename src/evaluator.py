@@ -482,7 +482,7 @@ def summarize_results(df, prep=None):
     print(f"{label}: acc={oacc*100.0:.1f}% (N={n1+n2}); acc={acc1*100.0:.2f}% (P1;N={n1}); acc={acc2*100.0:.2f}% (P2;N={n2}); ")
 
 def merge_results(input_file, output_file, dropcols=['sentence_text', 'X', 'P1', 'Y', 'P2', 'Z', 'context'], preprels=None):
-    devsrc = pd.read_csv(input_file)
+    devsrc = pd.read_csv(input_file, index_col="annidx")
     devres = load_results(output_file, drop_columns=[], index="annidx")
     if preprels is not None:
         devres  = fill_choices(devres, response_mapper=preprels)
