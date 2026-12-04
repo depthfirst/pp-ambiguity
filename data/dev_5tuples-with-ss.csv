@@ -1,0 +1,727 @@
+annidx,sentence_text,X,P1,Y,P2,Z,matters,attachment_or_justification,sem_frame,need_pic,image_filename,p1_relation,p2_relation,p1_supersense,p2_supersense
+0,"A man in a suit jacket with a ""free word"" sign.",A man,in,a suit jacket,with,a ” free word ” sign,Y,X,X (p Y) (p Z),FALSE,5016890643.jpg,Clothing,Attribute,Possession,Possession
+1,A game of rug bee between the black and white jersey players.,A game,of,rug bee,between,the black and white jersey players,Y,X,X (p Y) (p Z),FALSE,6536482681.jpg,Species,Co-Participants,Species,Agent
+2,A musical act on stage in the Good Morning America concert series.,A musical act,on,stage,in,the Good Morning America concert series,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4648495016.jpg,Setting,Activity,Locus,Locus
+3,A group of people at a J.P. Morgan Corporate Challenge event.,A group,of,people,at,a J.P. Morgan Corporate Challenge event,N,Group of Things,(X p Y) p Z,FALSE,4688204116.jpg,Group,Activity,QuantityItem,Locus
+4,A little girl in a red and pink floral shirt at an outdoor water fountain.,A little girl,in,a red and pink floral shirt,at,an outdoor water fountain,Y,X,X (p Y) (p Z),FALSE,3963770900.jpg,Clothing,Landmark,Possession,Locus
+5,A BMX bike rider in a black and red uniform on a dirt bike.,A BMX bike rider,in,a black and red uniform,on,a dirt bike,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3415003392.jpg,Clothing,Via,Possession,Locus
+6,What a bad call at the sports bar by the baseball umpire.,What a bad call,at,the sports bar,by,the baseball umpire,Y,X,X (p Y) (p Z),FALSE,2340774655.jpg,Setting,Agent,Locus,Agent
+7,Two brown and white dogs in the grass near a stone structure.,Two brown and white dogs,in,the grass,near,a stone structure,N,Commonsense Transitive,Not Sure,FALSE,432490118.jpg,Setting,Landmark,Locus,Locus
+8,A tourist boat on a river by a fake old building.,A tourist boat,on,a river,by,a fake old building,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4946877047.jpg,Setting,Landmark,Locus,Locus
+9,A large group of people underneath a large red tent.,A large group,of,people,underneath,a large red tent,N,Group of Things,(X p Y) p Z,FALSE,4649427913.jpg,Group,Landmark,QuantityItem,Locus
+10,A large white cruise ship in the background behind a black gate.,A large white cruise ship,in,the background,behind,a black gate,N,Commonsense Transitive,X (p Y) (p Z),FALSE,66452145.jpg,Spatial,Spatial,Locus,Locus
+11,A young Muslim woman on the street of an American city.,A young Muslim woman,on,the street,of,an American city,N,Commonsense Transitive,X p (Y p Z),FALSE,2523934341.jpg,Setting,PartWhole,Locus,Whole
+12,A young man on a bed in a small boat cabin.,A young man,on,a bed,in,a small boat cabin,N,Commonsense Transitive,Not Sure,FALSE,405117798.jpg,Landmark,Setting,Locus,Locus
+13,A large basket of dumplings in an asian cafeteria setting.,A large basket,of,dumplings,in,an asian cafeteria setting,N,Group of Things,(X p Y) p Z,FALSE,4857278968.jpg,PartWhole,Setting,Whole,Locus
+14,An Asian band in a parade with a female band majorette.,An Asian band,in,a parade,with,a female band majorette,N,Commonsense Transitive,Not Sure,TRUE,2340467281.jpg,Activity,Participant,Locus,PartPortion
+15,A little dark-haired boy on a chair in his white bathrobe.,A little dark-haired boy,on,a chair,in,his white bathrobe,Y,X,X (p Y) (p Z),FALSE,2556392380.jpg,Physical Support,Clothing,Locus,Possession
+16,A large black dog in the dirt with a small brown dog.,A large black dog,in,the dirt,with,a small brown dog,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3101796900.jpg,Setting,Participant,Locus,Ancillary
+17,"A man on stilts in a purple, yellow and white costume.",A man,on,stilts,in,"a purple , yellow and white costume",Y,X,X (p Y) (p Z),FALSE,168728234.jpg,Attribute,Clothing,Possession,Possession
+18,A crowd scene with people in yellow and white native clothing.,A crowd scene,with,people,in,yellow and white native clothing,Y,Y,X p (Y p Z),FALSE,3583516290.jpg,Participant,Clothing,Ancillary,Possession
+19,"A large, brown, fluffy dog with a small white and brown dog on a dirt surface.","A large , brown , fluffy dog",with,a small white and brown dog,on,a dirt surface,N,Commonsense Transitive,Not Sure,TRUE,453756106.jpg,Participant,Setting,Ancillary,Locus
+20,"A young man in a "" GIGOLO "" shirt at a reception desk.",A young man,in,"a "" GIGOLO "" shirt",at,a reception desk,Y,X,X (p Y) (p Z),FALSE,2697909987.jpg,Clothing,Landmark,Possession,Locus
+21,A little girl in a red flowered dress with a tennis racket.,A little girl,in,a red flowered dress,with,a tennis racket,Y,X,X (p Y) (p Z),FALSE,3447155358.jpg,Clothing,Attribute,Possession,Possession
+22,People on a street corner by a bright yellow car.,People,on,a street corner,by,a bright yellow car,Y,X,X (p Y) (p Z),FALSE,4503931941.jpg,Setting,Landmark,Locus,Locus
+23,A small child on a rotary swing ride at an amusement park.,A small child,on,a rotary swing ride,at,an amusement park,N,Commonsense Transitive,(X p Y) p Z,FALSE,7090197245.jpg,Vessel,Setting,Locus,Locus
+24,A child in a white shirt in a train passenger car.,A child,in,a white shirt,in,a train passenger car,Y,X,(X p Y) p Z,FALSE,2634334121.jpg,Clothing,Setting,Possession,Locus
+25,A statue of an athletic man on a large stone staircase.,A statue,of,an athletic man,on,a large stone staircase,Y,X,(X p Y) p Z,TRUE,4695471709.jpg,Display,Landmark,Topic,Locus
+26,A man in a tan jacket with a rather intense stare.,A man,in,a tan jacket,with,a rather intense stare,Y,X,X (p Y) (p Z),FALSE,4198940125.jpg,Clothing,Manner,Possession,Manner
+27,A man in a dark shirt with a conductor 's baton.,A man,in,a dark shirt,with,a conductor 's baton,Y,X,(X p Y) p Z,FALSE,4484143736.jpg,Clothing,Attribute,Possession,Possession
+28,three men at a washington mutual atm machine in the evening hours.,three men,at,a washington mutual atm machine,in,the evening hours,N,Commonsense Transitive,X (p Y) (p Z),FALSE,78879869.jpg,Landmark,Temporal,Locus,Time
+29,A child in red short and orange cap in a parking lot.,A child,in,red short and orange cap,in,a parking lot,Y,X,X (p Y) (p Z),FALSE,2828583747.jpg,Clothing,Setting,Possession,Locus
+30,A snowboarder on a wide plain of snow.,A snowboarder,on,a wide plain,of,snow,Y,Y,X p (Y p Z),FALSE,3364026240.jpg,Setting,PartWhole,Locus,Stuff
+31,A child on the bungee ride at Brighton Pier.,A child,on,the bungee ride,at,Brighton Pier,N,Commonsense Transitive,X (p Y) (p Z),FALSE,56659639.jpg,Vessel,Setting,Locus,Locus
+32,A group of people at an outdoor fruit market.,A group,of,people,at,an outdoor fruit market,N,Group of Things,(X p Y) p Z,FALSE,4892698507.jpg,Group,Setting,QuantityItem,Locus
+33,A group of people on laptops.,A group,of,people,on,laptops,N,Group of Things,(X p Y) p Z,FALSE,2309649133.jpg,Group,Instrument,QuantityItem,Instrument
+34,A crowd of people at a show.,A crowd,of,people,at,a show,N,Group of Things,(X p Y) p Z,FALSE,372559387.jpg,Group,Setting,QuantityItem,Locus
+35,Two young military men in camouflage with automatic weapons.,Two young military men,in,camouflage,with,automatic weapons,Y,X,X (p Y) (p Z),FALSE,4685060982.jpg,Clothing,Instrument,Possession,Possession
+36,People in the water with surfboards.,People,in,the water,with,surfboards,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4974671375.jpg,Setting,Vessel,Locus,Locus
+37,Man with poultry on a table.,Man,with,poultry,on,a table,Y,Y,X p (Y p Z),FALSE,3463067753.jpg,Landmark,Physical Support,Ancillary,Locus
+38,little kid in red snowsuit with hello kitty mittens.,little kid,in,red snowsuit,with,hello kitty mittens,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3320032226.jpg,Clothing,Clothing,Possession,Possession
+39,brown and white dog with a baseball in its mouth.,brown and white dog,with,a baseball,in,its mouth,Y,Y,Not Sure,FALSE,390671130.jpg,Landmark,Spatial,Possession,Locus
+40,A mother with a kid on a bicycle.,A mother,with,a kid,on,a bicycle,Y,X,(X p Y) p Z,TRUE,2295920018.jpg,Participant,Activity,Ancillary,Locus
+41,A man on a motorbike in midair.,A man,on,a motorbike,in,midair,N,Commonsense Transitive,Not Sure,FALSE,2992614450.jpg,Vessel,Spatial,Locus,Locus
+42,Many people at a dog show in a stadium.,Many people,at,a dog show,in,a stadium,N,Commonsense Transitive,,FALSE,4361532957.jpg,Activity,Setting,Locus,Locus
+43,One man in the distance on a bicycle.,One man,in,the distance,on,a bicycle,Y,X,X (p Y) (p Z),FALSE,7357208586.jpg,Spatial,Activity,Locus,Locus
+44,two men on motorcycles near a building.,two men,on,motorcycles,near,a building,N,Commonsense Transitive,,FALSE,343830875.jpg,Vessel,Landmark,Locus,Locus
+45,A man on a BMX bike in midair.,A man,on,a BMX bike,in,midair,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3470129475.jpg,Vessel,Spatial,Locus,Locus
+46,Photo of a red light on Hollywood Blvd.,Photo,of,a red light,on,Hollywood Blvd,Y,Y,X p (Y p Z),FALSE,4663465317.jpg,Display,Setting,Topic,Locus
+47,A blond woman with a red backpack in the snow.,A blond woman,with,a red backpack,in,the snow,Y,X,(X p Y) p Z,TRUE,369360998.jpg,Landmark,Setting,Possession,Locus
+48,Bagpiper on the street of a city.,Bagpiper,on,the street,of,a city,Y,Y,X p (Y p Z),FALSE,98438433.jpg,Setting,PartWhole,Locus,Whole
+49,A dog with big ears in the street.,A dog,with,big ears,in,the street,Y,X,(X p Y) p Z,FALSE,4972988789.jpg,Attribute,Setting,PartPortion,Locus
+50,Members of a fraternal organization in a graveyard.,Members,of,a fraternal organization,in,a graveyard,N,Group of Things,(X p Y) p Z,FALSE,3561543598.jpg,PartWhole,Setting,Org,Locus
+51,Two guys with a siberian huskie on a couch.,Two guys,with,a siberian huskie,on,a couch,Y,Y,Not Sure,TRUE,4661178321.jpg,Participant,Landmark,Ancillary,Ancillary
+52,Children at the park with their parents.,Children,at,the park,with,their parents,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2346772831.jpg,Setting,Participant,Locus,Ancillary
+53,People under a tent at a reception.,People,under,a tent,at,a reception,N,Commonsense Transitive,X (p Y) (p Z),FALSE,1409731198.jpg,Landmark,Activity,Locus,Locus
+54,A couple in old clothing at an outdoor table.,A couple,in,old clothing,at,an outdoor table,Y,X,X (p Y) (p Z),FALSE,3088922727.jpg,Clothing,Landmark,Possession,Locus
+55,A man on a cellphone at a table.,A man,on,a cellphone,at,a table,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4905858282.jpg,Activity,Landmark,Locus,Locus
+56,A large group of young children with basketballs.,A large group,of,young children,with,basketballs,N,Group of Things,(X p Y) p Z,FALSE,32627994.jpg,Group,Attribute,QuantityItem,Possession
+57,Racks of plants at the farm products store.,Racks,of,plants,at,the farm products store,N,Group of Things,(X p Y) p Z,FALSE,3600403707.jpg,Group,Setting,QuantityItem,Locus
+58,People on a ride at a fair.,People,on,a ride,at,a fair,N,Commonsense Transitive,Not Sure,FALSE,1417031097.jpg,Vessel,Activity,Locus,Locus
+59,Two bicyclists in a race with helmets.,Two bicyclists,in,a race,with,helmets,N,Commonsense Transitive,X (p Y) (p Z),FALSE,7914604678.jpg,Activity,Clothing,Locus,Possession
+60,Woman in white dress with flowers.,Woman,in,white dress,with,flowers,Y,X,Not Sure,TRUE,2817414272.jpg,Clothing,Attribute,Possession,Possession
+61,A woman with feathers in her hair.,A woman,with,feathers,in,her hair,Y,Y,Not Sure,FALSE,4970631613.jpg,Clothing,Spatial,Possession,Locus
+62,two kids with adults at a table.,two kids,with,adults,at,a table,Y,X,Not Sure,TRUE,4556218676.jpg,Participant,Landmark,Ancillary,Locus
+63,A child at an amusement park with a Disney character.,A child,at,an amusement park,with,a Disney character,N,Commonsense Transitive,X (p Y) (p Z),TRUE,3179230430.jpg,Setting,Participant,Locus,Ancillary
+64,A nighttime scene of a busy brick road in England.,A nighttime scene,of,a busy brick road,in,England,N,Commonsense Transitive,X (p Y) (p Z),FALSE,6994642420.jpg,Setting,Setting,Locus,Locus
+65,A snowboarder with a colorful board in the air.,A snowboarder,with,a colorful board,in,the air,N,Commonsense Transitive,(X p Y) p Z,TRUE,6493407251.jpg,Instrument,Spatial,Possession,Locus
+66,A security guard on watch duty at the museum.,A security guard,on,watch duty,at,the museum,N,Commonsense Transitive,X (p Y) (p Z),FALSE,105077209.jpg,Activity,Setting,Locus,Locus
+67,An older woman with a small dog in the snow.,An older woman,with,a small dog,in,the snow,N,Commonsense Transitive,(X p Y) p Z,TRUE,3393446245.jpg,Participant,Spatial,Ancillary,Locus
+68,a girl in a red skirt with some hula hoops.,a girl,in,a red skirt,with,some hula hoops,Y,X,(X p Y) p Z,TRUE,2522467011.jpg,Clothing,Attribute,Possession,Possession
+69,Three people on a ski trail on a sunny day.,Three people,on,a ski trail,on,a sunny day,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3291979978.jpg,Setting,Temporal,Locus,Temporal
+70,A storefront with poor artist rendition of street art.,A storefront,with,poor artist rendition,of,street art,Y,Y,X p (Y p Z),FALSE,2400461120.jpg,Attribute,Species,Possession,Topic
+71,Four swimmers in the crystal blue ocean with yellow surfboards.,Four swimmers,in,the crystal blue ocean,with,yellow surfboards,N,Commonsense Transitive,X (p Y) (p Z),FALSE,1998457059.jpg,Setting,Vessel,Locus,Locus
+72,A gathering of people in Birmingham.,A gathering,of,people,in,Birmingham,N,Group of Things,(X p Y) p Z,FALSE,468610158.jpg,Group,Setting,QuantityItem,Locus
+73,An outdoor market with lots of vegetables.,An outdoor market,with,lots,of,vegetables,N,Group of Things,X p (Y p Z),FALSE,450746926.jpg,Attribute,Group,Characteristic,QuantityItem
+74,Woman in black graduation gown with red flower.,Woman,in,black graduation gown,with,red flower,Y,X,X (p Y) (p Z),TRUE,4610973875.jpg,Clothing,Attribute,Possession,Possession
+75,A little girl on a piece of playground equipment.,A little girl,on,a piece,of,playground equipment,Y,Y,X p (Y p Z),FALSE,444057017.jpg,Landmark,PartWhole,Locus,QuantityItem
+76,Six people at some sort of a conference.,Six people,at,some sort,of,a conference,Y,Y,X p (Y p Z),FALSE,4862709647.jpg,Activity,Species,Locus,Species
+77,A group of people on a boat.,A group,of,people,on,a boat,N,Group of Things,(X p Y) p Z,FALSE,2460797929.jpg,Group,Landmark,QuantityItem,Locus
+78,somebody in the air on a board.,somebody,in,the air,on,a board,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2971431335.jpg,Spatial,Instrument,Locus,Locus
+79,A child in a red coat in a snow fort.,A child,in,a red coat,in,a snow fort,Y,X,(X p Y) p Z,FALSE,6625916149.jpg,Clothing,Landmark,Possession,Locus
+80,A bird with a bug in its mouth.,A bird,with,a bug,in,its mouth,Y,Y,Not Sure,FALSE,3547600292.jpg,Participant,Spatial,Possession,Locus
+81,A person above their surfboard on the water.,A person,above,their surfboard,on,the water,N,Semantic Transitive,X (p Y) (p Z),FALSE,2952141476.jpg,Vessel,Setting,Locus,Locus
+82,Young girl ballerinas in white tutus on a stage.,Young girl ballerinas,in,white tutus,on,a stage,Y,X,X (p Y) (p Z),FALSE,632608471.jpg,Clothing,Landmark,Possession,Locus
+83,A woman in black hula hoops in a park.,A woman,in,black hula hoops,in,a park,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2772532341.jpg,Activity,Landmark,Locus,Locus
+84,A girl on a swing in the park.,A girl,on,a swing,in,the park,N,Commonsense Transitive,X (p Y) (p Z),FALSE,544122267.jpg,Vessel,Landmark,Locus,Locus
+85,Some patrons at a some sort of diner.,Some patrons,at,a some sort,of,diner,Y,Y,,FALSE,265561932.jpg,Setting,Species,Locus,Species
+86,young boy in orange sweatshirt on a log.,young boy,in,orange sweatshirt,on,a log,Y,X,X (p Y) (p Z),FALSE,3177914410.jpg,Clothing,Landmark,Possession,Locus
+87,Obese women at public showers on sand.,Obese women,at,public showers,on,sand,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4820007869.jpg,Landmark,Setting,Locus,Locus
+88,Young musicians in concert at night.,Young musicians,in,concert,at,night,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3232734391.jpg,Activity,Temporal,Locus,Time
+89,A person on a boat in a canal.,A person,on,a boat,in,a canal,N,Commonsense Transitive,X (p Y) (p Z),FALSE,326585030.jpg,Activity,Setting,Locus,Locus
+90,Bird 's eye view of a driver in his car.,Bird 's eye view,of,a driver,in,his car,Y,Y,X p (Y p Z),FALSE,3171347658.jpg,Spatial,Landmark,Topic,Locus
+91,Man with gray shirt with a white name badge.,Man,with,gray shirt,with,a white name badge,N,Commonsense Transitive,X (p Y) (p Z),TRUE,3532192208.jpg,Clothing,Attribute,Possession,Possession
+92,A group of people in various costumes.,A group,of,people,in,various costumes,N,Group of Things,(X p Y) p Z,FALSE,2282098850.jpg,Group,Clothing,QuantityItem,Possession
+93,a concert with big crowd on a stage.,a concert,with,big crowd,on,a stage,Y,X,X p (Y p Z),TRUE,2592821012.jpg,Participant,Setting,Ancillary,Locus
+94,Two men with children on their shoulders.,Two men,with,children,on,their shoulders,Y,Y,Not Sure,FALSE,4644598327.jpg,Participant,Spatial,Ancillary,Locus
+95,A man on a white waterskiing ramp on a lake.,A man,on,a white waterskiing ramp,on,a lake,N,Semantic Transitive,(X p Y) p Z,FALSE,2899622876.jpg,Activity,Setting,Locus,Locus
+96,A young boy with a race tag on his shirt.,A young boy,with,a race tag,on,his shirt,Y,Y,Not Sure,FALSE,4954088684.jpg,Attribute,Spatial,Possession,Locus
+97,Dogs near the edge of water.,Dogs,near,the edge,of,water,Y,Y,X p (Y p Z),FALSE,2384401298.jpg,Landmark,Aspect,Locus,PartPortion
+98,A man in a sweatshirt in the woods.,A man,in,a sweatshirt,in,the woods,Y,X,X (p Y) (p Z),FALSE,2930318834.jpg,Clothing,Setting,Possession,Locus
+99,A group of Asian students in their uniforms.,A group,of,Asian students,in,their uniforms,N,Group of Things,(X p Y) p Z,FALSE,4869914617.jpg,Group,Clothing,QuantityItem,Possession
+100,A person with a straw hat in the brush.,A person,with,a straw hat,in,the brush,Y,X,(X p Y) p Z,FALSE,61745811.jpg,Clothing,Setting,Possession,Locus
+102,A girl with a bike under a tent.,A girl,with,a bike,under,a tent,N,Commonsense Transitive,Not Sure,TRUE,4978967141.jpg,Landmark,Landmark,Ancillary,Locus
+103,People in a shop under a tent.,People,in,a shop,under,a tent,N,Commonsense Transitive,Not Sure,TRUE,501520507.jpg,Setting,Landmark,Locus,Locus
+104,A few people on a canoe in the water.,A few people,on,a canoe,in,the water,N,Commonsense Transitive,X (p Y) (p Z),FALSE,27683428.jpg,Vessel,Setting,Locus,Locus
+105,A woman in a skirt in a city area.,A woman,in,a skirt,in,a city area,Y,X,X (p Y) (p Z),FALSE,4751205553.jpg,Clothing,Setting,Possession,Locus
+106,Three people on comfortable seating in a waiting room.,Three people,on,comfortable seating,in,a waiting room,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4093460759.jpg,Landmark,Setting,Locus,Locus
+107,Three women in white hats in a line.,Three women,in,white hats,in,a line,Y,X,X (p Y) (p Z),FALSE,3249062399.jpg,Clothing,Spatial,Possession,Locus
+108,Two boys with blue swim caps in the murky water.,Two boys,with,blue swim caps,in,the murky water,Y,X,(X p Y) p Z,FALSE,2866529477.jpg,Clothing,Spatial,Possession,Locus
+109,Children in a field at dusk.,Children,in,a field,at,dusk,N,Commonsense Transitive,(X p Y) p Z,FALSE,2064780645.jpg,Setting,Temporal,Locus,Time
+110,An aerial shot of a big crowd of people.,An aerial shot,of,a big crowd,of,people,N,Group of Things,X p (Y p Z),FALSE,488545333.jpg,Display,Group,Topic,QuantityItem
+111,Two dancers on stage in a club.,Two dancers,on,stage,in,a club,N,Commonsense Transitive,X (p Y) (p Z),FALSE,141364977.jpg,Activity,Setting,Locus,Locus
+112,A crowded city street with lots of pedestrians.,A crowded city street,with,lots,of,pedestrians,N,Group of Things,X p (Y p Z),FALSE,4477683613.jpg,Participant,Group,Ancillary,QuantityItem
+113,Two jockeys on their horses on a racetrack.,Two jockeys,on,their horses,on,a racetrack,N,Semantic Transitive,(X p Y) p Z,FALSE,6944127567.jpg,Vessel,Setting,Locus,Locus
+114,Three men in reflective suits in a field.,Three men,in,reflective suits,in,a field,Y,X,(X p Y) p Z,FALSE,1873704867.jpg,Clothing,Setting,Possession,Locus
+115,People in strange costumes in a play.,People,in,strange costumes,in,a play,Y,X,(X p Y) p Z,FALSE,2979997455.jpg,Clothing,Activity,Possession,Locus
+116,A young boy in a small canoe on a lake.,A young boy,in,a small canoe,on,a lake,N,Commonsense Transitive,X (p Y) (p Z),FALSE,194702176.jpg,Vessel,Setting,Locus,Locus
+117,Protest in the streets of Dominican Republic.,Protest,in,the streets,of,Dominican Republic,Y,Y,X p (Y p Z),FALSE,4706466713.jpg,Setting,PartWhole,Locus,Whole
+118,A crowd scene with pigeons in a plaza.,A crowd scene,with,pigeons,in,a plaza,N,Commonsense Transitive,(X p Y) p Z,FALSE,3492734013.jpg,Participant,Setting,Ancillary,Locus
+119,A dog with a baseball in his mouth.,A dog,with,a baseball,in,his mouth,Y,Y,Not Sure,FALSE,3622929632.jpg,Attribute,Spatial,Possession,Locus
+120,A group of girls in leotards.,A group,of,girls,in,leotards,N,Group of Things,(X p Y) p Z,FALSE,5949695639.jpg,Group,Clothing,QuantityItem,Possession
+122,Children in boats in the water.,Children,in,boats,in,the water,N,Commonsense Transitive,X (p Y) (p Z),FALSE,445259867.jpg,Landmark,Setting,Locus,Locus
+123,Group of workers at the olympics.,Group,of,workers,at,the olympics,N,Group of Things,(X p Y) p Z,FALSE,7700377542.jpg,Group,Activity,QuantityItem,Locus
+124,A person on a boat by the shore.,A person,on,a boat,by,the shore,N,Commonsense Transitive,Not Sure,FALSE,3376435746.jpg,Landmark,Setting,Locus,Locus
+125,A catcher in a baseball game in ready position.,A catcher,in,a baseball game,in,ready position,Y,X,X (p Y) (p Z),FALSE,6161755456.jpg,Activity,Spatial,Locus,Locus
+126,A photo of four people in a kitchen.,A photo,of,four people,in,a kitchen,Y,Y,X p (Y p Z),FALSE,3158680604.jpg,Display,Setting,Topic,Locus
+127,A boy on a bicycle in midair.,A boy,on,a bicycle,in,midair,N,Commonsense Transitive,Not Sure,FALSE,3470129475.jpg,Activity,Spatial,Locus,Locus
+128,A group of kids on stage.,A group,of,kids,on,stage,N,Group of Things,(X p Y) p Z,FALSE,2046778775.jpg,Group,Setting,QuantityItem,Locus
+129,Man in black leather on a motorcycle.,Man,in,black leather,on,a motorcycle,Y,X,X (p Y) (p Z),FALSE,3530502404.jpg,Clothing,Activity,Possession,Locus
+130,Crowd of people near the water.,Crowd,of,people,near,the water,N,Group of Things,(X p Y) p Z,FALSE,1962729184.jpg,Group,Landmark,QuantityItem,Locus
+131,Dirty car in body of water.,Dirty car,in,body,of,water,Y,Y,X p (Y p Z),FALSE,211981411.jpg,Setting,PartWhole,Locus,Whole
+132,Dog in field with yellow posts.,Dog,in,field,with,yellow posts,N,Commonsense Transitive,X p (Y p Z),FALSE,2935703360.jpg,Setting,Landmark,Locus,Possession
+133,Three young men on a boat with no life jackets.,Three young men,on,a boat,with,no life jackets,N,Commonsense Transitive,Not Sure,FALSE,5761270577.jpg,Activity,Attribute,Locus,PartPortion
+134,A white jeep in the dirt in the woods.,A white jeep,in,the dirt,in,the woods,N,Commonsense Transitive,X (p Y) (p Z),FALSE,508432819.jpg,Setting,Setting,Locus,Locus
+135,A fisherman in a field near a lake.,A fisherman,in,a field,near,a lake,N,Commonsense Transitive,Not Sure,FALSE,2337757064.jpg,Setting,Landmark,Locus,Locus
+136,A brown dog with a purple Frisbee in its mouth.,A brown dog,with,a purple Frisbee,in,its mouth,Y,Y,Adjunct Clause,FALSE,430173345.jpg,Attribute,Spatial,Possession,Locus
+137,Two women with their dogs on a forest path.,Two women,with,their dogs,on,a forest path,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3356494271.jpg,Participant,Setting,Ancillary,Locus
+138,A brunette with a lei around her head.,A brunette,with,a lei,around,her head,Y,Y,Adjunct Clause,FALSE,4590153852.jpg,Attribute,Spatial,Possession,Locus
+139,A singer of a band on stage.,A singer,of,a band,on,stage,N,Commonsense Transitive,Not Sure,TRUE,4107979730.jpg,PartWhole,Setting,Org,Locus
+140,A DJ at a public gathering with his equipment.,A DJ,at,a public gathering,with,his equipment,Y,X,X (p Y) (p Z),FALSE,1225687681.jpg,Setting,Attribute,Locus,Possession
+141,Toddler with milk around his mouth.,Toddler,with,milk,around,his mouth,Y,Y,Adjunct Clause,FALSE,2644916196.jpg,Attribute,Spatial,Possession,Locus
+142,Rollerblader in the air above a ramp.,Rollerblader,in,the air,above,a ramp,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2876494009.jpg,Spatial,Spatial,Locus,Locus
+143,A young blond girl with a red and blue mark on her cheek.,A young blond girl,with,a red and blue mark,on,her cheek,Y,Y,Not Sure,FALSE,4785970716.jpg,Attribute,Spatial,Possession,Locus
+144,Two cowboys on horseback in a rodeo.,Two cowboys,on,horseback,in,a rodeo,Y,X,(X p Y) p Z,FALSE,732446750.jpg,Vessel,Activity,Locus,Locus
+145,A Jewish boy behind the Star of David.,A Jewish boy,behind,the Star,of,David,Y,Group of Things,,FALSE,209274114.jpg,Landmark,Attribute,Locus,PartPortion
+146,A team of women rollerbladers in black uniforms.,A team,of,women rollerbladers,in,black uniforms,N,Group of Things,(X p Y) p Z,FALSE,2339533906.jpg,Group,Clothing,OrgMember,Possession
+147,Beautiful scenery with a boat on the lake.,Beautiful scenery,with,a boat,on,the lake,N,Commonsense Transitive,Not Sure,FALSE,2057160636.jpg,Landmark,Setting,Ancillary,Locus
+148,A crowd of people in a parade.,A crowd,of,people,in,a parade,N,Group of Things,(X p Y) p Z,FALSE,1732047510.jpg,Group,Activity,QuantityItem,Locus
+149,Man with a polaroid camera in the woods.,Man,with,a polaroid camera,in,the woods,Y,X,(X p Y) p Z,FALSE,2173828253.jpg,Attribute,Setting,Possession,Locus
+150,people at an outdoor restaurant on the sidewalk.,people,at,an outdoor restaurant,on,the sidewalk,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4755080891.jpg,Setting,Setting,Locus,Locus
+151,two men in a fight in a ring.,two men,in,a fight,in,a ring,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3181599388.jpg,Activity,Setting,Locus,Locus
+152,Four men with a sunset in background.,Four men,with,a sunset,in,background,Y,Y,X p (Y p Z),FALSE,3306212559.jpg,Setting,Spatial,Locus,Locus
+153,A group of people at a rodeo.,A group,of,people,at,a rodeo,N,Group of Things,(X p Y) p Z,FALSE,2956697221.jpg,Group,Activity,QuantityItem,Locus
+154,People in the water at the beach.,People,in,the water,at,the beach,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4653320440.jpg,Setting,Setting,Locus,Locus
+155,A beautiful view of the mountains on a snowy day.,A beautiful view,of,the mountains,on,a snowy day,N,Commonsense Transitive,X (p Y) (p Z),FALSE,224273695.jpg,Display,Temporal,Topic,Temporal
+156,An image of a city street with several vehicles.,An image,of,a city street,with,several vehicles,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4433634883.jpg,Display,Landmark,Topic,Ancillary
+157,A woman with her arm around another woman 's shoulders.,A woman,with,her arm,around,another woman 's shoulders,Y,Y,Adjunct Clause,FALSE,4379578964.jpg,Attribute,Spatial,PartPortion,Locus
+158,Two young girls with exaggerated expressions on their faces.,Two young girls,with,exaggerated expressions,on,their faces,Y,Y,Adjunct Clause,FALSE,2175631995.jpg,Attribute,Spatial,Characteristic,Locus
+159,A gambling game between several people at a casino.,A gambling game,between,several people,at,a casino,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3486869248.jpg,Participant,Setting,Agent,Locus
+160,Three people on a city beach with two little dogs.,Three people,on,a city beach,with,two little dogs,N,Commonsense Transitive,X (p Y) (p Z),TRUE,3280173193.jpg,Setting,Participant,Locus,Ancillary
+161,A group of police officers in riot gear.,A group,of,police officers,in,riot gear,N,Group of Things,(X p Y) p Z,FALSE,4616045208.jpg,Group,Clothing,QuantityItem,Possession
+162,man in blue shirt on street.,man,in,blue shirt,on,street,Y,X,(X p Y) p Z,FALSE,330353975.jpg,Clothing,Setting,Possession,Locus
+163,A group of gay men at a event.,A group,of,gay men,at,a event,N,Group of Things,(X p Y) p Z,FALSE,21833287.jpg,Group,Activity,QuantityItem,Locus
+164,African-American man with a poster in Times Square.,African-American man,with,a poster,in,Times Square,N,Commonsense Transitive,(X p Y) p Z,FALSE,4754633621.jpg,Attribute,Setting,Possession,Locus
+165,A child with his mouth on a red plastic toy.,A child,with,his mouth,on,a red plastic toy,Y,Y,Adjunct Clause,FALSE,964197865.jpg,Attribute,Spatial,PartPortion,Locus
+166,Women skaters on a skating rink in athletic equipment.,Women skaters,on,a skating rink,in,athletic equipment,Y,X,X (p Y) (p Z),FALSE,2866093652.jpg,Setting,Clothing,Locus,Possession
+167,A wedding in a church with wooden cathedral ceilings.,A wedding,in,a church,with,wooden cathedral ceilings,Y,Y,X p (Y p Z),FALSE,2954840987.jpg,Setting,Attribute,Locus,PartPortion
+168,A young boy on his knees with a hammer.,A young boy,on,his knees,with,a hammer,Y,X,X (p Y) (p Z),FALSE,3449891876.jpg,Spatial,Attribute,Locus,Possession
+169,A child with ice cream on his face.,A child,with,ice cream,on,his face,Y,Y,Adjunct Clause,FALSE,4475326892.jpg,Attribute,Spatial,Possession,Locus
+170,Woman with yellow flower in hair.,Woman,with,yellow flower,in,hair,Y,Y,Not Sure,FALSE,4616068657.jpg,Attribute,Spatial,Possession,Locus
+171,Three people at a library with computers.,Three people,at,a library,with,computers,Y,X,(X p Y) p Z,TRUE,3945005060.jpg,Setting,Attribute,Locus,Possession
+172,A child at the height of a swing.,A child,at,the height,of,a swing,Y,Y,X p (Y p Z),FALSE,3638688673.jpg,Spatial,Aspect,Locus,Characteristic
+173,Bearded man with sunglasses in the mountains.,Bearded man,with,sunglasses,in,the mountains,Y,X,(X p Y) p Z,FALSE,265528702.jpg,Attribute,Setting,Possession,Locus
+174,A line of spectators at a race.,A line,of,spectators,at,a race,N,Group of Things,,FALSE,3458211052.jpg,Group,Activity,QuantityItem,Locus
+175,A girl in yellow dress near a restaurant.,A girl,in,yellow dress,near,a restaurant,Y,X,(X p Y) p Z,FALSE,2545363449.jpg,Clothing,Landmark,Possession,Locus
+176,A young female in the air with rollerskates.,A young female,in,the air,with,rollerskates,Y,X,(X p Y) p Z,FALSE,5392145976.jpg,Spatial,Attribute,Locus,Possession
+177,A group of asian children at school.,A group,of,asian children,at,school,N,Group of Things,(X p Y) p Z,FALSE,2101756743.jpg,Group,Setting,QuantityItem,Locus
+178,A woman with a toddler in a striped dress.,A woman,with,a toddler,in,a striped dress,Y,Y,Not Sure,TRUE,3250593457.jpg,Participant,Clothing,Ancillary,Possession
+179,boys in a marketplace in india.,boys,in,a marketplace,in,india,N,Commonsense Transitive,X (p Y) (p Z),FALSE,559852881.jpg,Setting,Setting,Locus,Locus
+180,A dog in the air above the swimming pool.,A dog,in,the air,above,the swimming pool,N,Commonsense Transitive,(X p Y) p Z,FALSE,1178705300.jpg,Spatial,Spatial,Locus,Locus
+181,Dark image of two people inside a fish market.,Dark image,of,two people,inside,a fish market,N,Commonsense Transitive,X p (Y p Z),FALSE,4027325112.jpg,Display,Setting,Topic,Locus
+182,War protesters at a rally with a sign.,War protesters,at,a rally,with,a sign,Y,X,X (p Y) (p Z),TRUE,137431253.jpg,Activity,Attribute,Locus,Possession
+183,Little girl with pigtails on the beach.,Little girl,with,pigtails,on,the beach,Y,X,X (p Y) (p Z),FALSE,421648862.jpg,Attribute,Setting,PartPortion,Locus
+184,A snowboarder on a mountaintop in a bright green jacket.,A snowboarder,on,a mountaintop,in,a bright green jacket,Y,X,X (p Y) (p Z),FALSE,4511353486.jpg,Setting,Clothing,Locus,Possession
+185,A black poodle with a rope toy in its mouth.,A black poodle,with,a rope toy,in,its mouth,Y,Y,Adjunct Clause,FALSE,3317145805.jpg,Attribute,Spatial,Possession,Locus
+186,A bunch of asian children on steps.,A bunch,of,asian children,on,steps,N,Group of Things,(X p Y) p Z,FALSE,2228022180.jpg,Group,Setting,QuantityItem,Locus
+187,A group of people at a parade.,A group,of,people,at,a parade,N,Group of Things,(X p Y) p Z,FALSE,23775702.jpg,Group,Activity,QuantityItem,Locus
+188,a little boy at the beach with a surfboard.,a little boy,at,the beach,with,a surfboard,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2559921948.jpg,Setting,Vessel,Locus,Locus
+189,People with camping equipment on rocky ground.,People,with,camping equipment,on,rocky ground,N,Commonsense Transitive,Not Sure,TRUE,413737417.jpg,Attribute,Setting,Possession,Locus
+190,Group of kids in the park.,Group,of,kids,in,the park,N,Group of Things,(X p Y) p Z,FALSE,270419656.jpg,Group,Setting,QuantityItem,Locus
+191,A woman with a feather on her hat.,A woman,with,a feather,on,her hat,Y,Y,Not Sure,FALSE,3072730593.jpg,Clothing,Spatial,Possession,Locus
+192,A boat with a roof on green water.,A boat,with,a roof,on,green water,Y,X,(X p Y) p Z,TRUE,3356369156.jpg,Attribute,Setting,PartPortion,Locus
+193,A group of men in the water.,A group,of,men,in,the water,N,Group of Things,(X p Y) p Z,FALSE,8156520592.jpg,Group,Setting,QuantityItem,Locus
+194,A dog on the heels of a man.,A dog,on,the heels,of,a man,N,Commonsense Transitive,X p (Y p Z),FALSE,763577068.jpg,Spatial,Possessor,Locus,PartPortion
+195,Two children in a field of red flowers.,Two children,in,a field,of,red flowers,Y,Y,X p (Y p Z),FALSE,3478877323.jpg,Setting,PartWhole,Locus,Stuff
+196,A crowd of people underneath a Hi-Pointe neon sign.,A crowd,of,people,underneath,a Hi-Pointe neon sign,N,Group of Things,(X p Y) p Z,FALSE,525338588.jpg,Group,Landmark,QuantityItem,Locus
+197,A little girl in a dress on a playground.,A little girl,in,a dress,on,a playground,Y,X,(X p Y) p Z,FALSE,432945206.jpg,Clothing,Setting,Possession,Locus
+198,Kids at a water park on steps.,Kids,at,a water park,on,steps,Y,X,X (p Y) (p Z),FALSE,4806313842.jpg,Setting,Setting,Locus,Locus
+199,The outside of a fashion store beside a road.,The outside,of,a fashion store,beside,a road,N,Semantic Transitive,Not Sure,FALSE,3677656080.jpg,Attribute,Landmark,PartPortion,Locus
+200,Many people at a rally on a sunny day.,Many people,at,a rally,on,a sunny day,N,Commonsense Transitive,X (p Y) (p Z),FALSE,5851970989.jpg,Activity,Temporal,Locus,Temporal
+201,Two young women with a large piece of paper.,Two young women,with,a large piece,of,paper,Y,Y,X p (Y p Z),FALSE,3497485793.jpg,Landmark,PartWhole,Possession,Stuff
+202,Two girls on a ride at an amusement park.,Two girls,on,a ride,at,an amusement park,N,Commonsense Transitive,X (p Y) (p Z),FALSE,511282305.jpg,Vessel,Setting,Locus,Locus
+203,Two children at a medieval picture with face cutouts.,Two children,at,a medieval picture,with,face cutouts,Y,Y,X p (Y p Z),TRUE,3498240367.jpg,Landmark,Attribute,Locus,Possession
+204,Two people on a surfboard in the water.,Two people,on,a surfboard,in,the water,N,Commonsense Transitive,(X p Y) p Z,FALSE,2696060728.jpg,Vessel,Setting,Locus,Locus
+205,A man on a cellphone by the fountain.,A man,on,a cellphone,by,the fountain,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4691807711.jpg,Activity,Landmark,Locus,Locus
+206,A group of kids in a yard.,A group,of,kids,in,a yard,N,Group of Things,(X p Y) p Z,FALSE,3039099054.jpg,Group,Setting,QuantityItem,Locus
+207,person on a wakeboard in the air.,person,on,a wakeboard,in,the air,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2473689180.jpg,Vessel,Spatial,Locus,Locus
+208,A little boy at the steering wheel of a vehicle.,A little boy,at,the steering wheel,of,a vehicle,Y,Y,X p (Y p Z),FALSE,2755053974.jpg,Landmark,PartWhole,Locus,PartPortion
+209,Two Japanese ladies with colorful kimonos on them.,Two Japanese ladies,with,colorful kimonos,on,them,Y,Y,Adjunct Clause,FALSE,308014594.jpg,Clothing,Spatial,Possession,Locus
+210,An Asian woman with her luggage in a train station.,An Asian woman,with,her luggage,in,a train station,Y,X,Not Sure,FALSE,4247623205.jpg,Attribute,Setting,Possession,Locus
+211,An elderly person with a brick wall in the background.,An elderly person,with,a brick wall,in,the background,Y,Y,X p (Y p Z),FALSE,2950393735.jpg,Landmark,Spatial,Ancillary,Locus
+212,A child with his hands on his head.,A child,with,his hands,on,his head,Y,Y,Not Sure,FALSE,1363924449.jpg,Attribute,Spatial,PartPortion,Locus
+213,A man in a white outfit on a bench.,A man,in,a white outfit,on,a bench,Y,X,X (p Y) (p Z),FALSE,540873795.jpg,Clothing,Physical Support,Possession,Locus
+214,Two men in a room with many beds.,Two men,in,a room,with,many beds,N,Commonsense Transitive,X p (Y p Z),FALSE,2391883944.jpg,Setting,Attribute,Locus,Characteristic
+215,A couple of officers on a scene.,A couple,of,officers,on,a scene,N,Group of Things,(X p Y) p Z,FALSE,404591372.jpg,Group,Setting,QuantityItem,Locus
+216,Women workers in a produce market in a foreign land.,Women workers,in,a produce market,in,a foreign land,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4200405484.jpg,Setting,Setting,Locus,Locus
+217,A snowboarder in the air above snow.,A snowboarder,in,the air,above,snow,N,Commonsense Transitive,Not Sure,FALSE,3474958471.jpg,Spatial,Spatial,Locus,Locus
+218,A man in an american flag costume at a fair.,A man,in,an american flag costume,at,a fair,Y,X,(X p Y) p Z,FALSE,5902806140.jpg,Clothing,Setting,Possession,Locus
+219,Race cars at night in the rain.,Race cars,at,night,in,the rain,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2978271431.jpg,Temporal,Temporal,Time,Temporal
+220,A snowy city with an advertisement of a shirtless man.,A snowy city,with,an advertisement,of,a shirtless man,Y,Y,X p (Y p Z),FALSE,2039918946.jpg,Landmark,Display,Ancillary,Topic
+221,A man with a tennis racket in a field.,A man,with,a tennis racket,in,a field,Y,X,X (p Y) (p Z),FALSE,3235616503.jpg,Attribute,Setting,Possession,Locus
+222,Crowd of people at the beach.,Crowd,of,people,at,the beach,N,Group of Things,(X p Y) p Z,FALSE,1048710776.jpg,Group,Setting,QuantityItem,Locus
+223,Chevrolet car on display at a convention.,Chevrolet car,on,display,at,a convention,N,Commonsense Transitive,(X p Y) p Z,FALSE,144571886.jpg,Attribute,Setting,Characteristic,Locus
+224,Baby with his dads glasses in his mouth.,Baby,with,his dads glasses,in,his mouth,Y,Y,Adjunct Clause,FALSE,3262760716.jpg,Attribute,Spatial,Possession,Locus
+225,blond child with white long-sleeve shirt with static hair.,blond child,with,white long-sleeve shirt,with,static hair,Y,X,X (p Y) (p Z),FALSE,2211495714.jpg,Clothing,Attribute,Possession,PartPortion
+226,Group of male and female singers on stage.,Group,of,male and female singers,on,stage,N,Group of Things,(X p Y) p Z,FALSE,24183660.jpg,Group,Setting,QuantityItem,Locus
+227,A silhouette of a skateboarder in the air.,A silhouette,of,a skateboarder,in,the air,N,Commonsense Transitive,X p (Y p Z),FALSE,3629492654.jpg,Display,Spatial,Topic,Locus
+228,A group of young ladies in bikinis.,A group,of,young ladies,in,bikinis,N,Group of Things,(X p Y) p Z,FALSE,1244306891.jpg,Group,Clothing,QuantityItem,Possession
+229,a statue of a woman with long hair.,a statue,of,a woman,with,long hair,N,Commonsense Transitive,X p (Y p Z),FALSE,4615629011.jpg,Display,Attribute,Topic,PartPortion
+230,A man in a blue and black helmet on a bicycle.,A man,in,a blue and black helmet,on,a bicycle,Y,X,X (p Y) (p Z),FALSE,3503414651.jpg,Clothing,Vessel,Possession,Locus
+231,three men in a crevice in a street.,three men,in,a crevice,in,a street,N,Commonsense Transitive,Not Sure,FALSE,422737954.jpg,Spatial,Setting,Locus,Locus
+232,A man with a red helmet in the mountains.,A man,with,a red helmet,in,the mountains,Y,X,(X p Y) p Z,FALSE,319694602.jpg,Clothing,Setting,Possession,Locus
+233,Children on an observation deck at a park.,Children,on,an observation deck,at,a park,N,Commonsense Transitive,Not Sure,FALSE,2916012955.jpg,Setting,Setting,Locus,Locus
+234,A vast ocean with surfers in it.,A vast ocean,with,surfers,in,it,Y,Y,Adjunct Clause,FALSE,4974671375.jpg,Participant,Spatial,Ancillary,Locus
+236,Group of women with headscarves.,Group,of,women,with,headscarves,N,Group of Things,(X p Y) p Z,FALSE,2680418020.jpg,Group,Clothing,QuantityItem,Possession
+237,Black poodle with toy in mouth.,Black poodle,with,toy,in,mouth,Y,Y,Adjunct Clause,FALSE,2842032768.jpg,Attribute,Spatial,Possession,Locus
+238,Three young boys with their arms around eachothers shoulders.,Three young boys,with,their arms,around,eachothers shoulders,Y,Y,Not Sure,FALSE,2075493556.jpg,Attribute,Spatial,PartPortion,Locus
+239,Many people near a crosswalk in a busy city.,Many people,near,a crosswalk,in,a busy city,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2326294409.jpg,Landmark,Setting,Locus,Locus
+240,A man with a large hat in the bushes.,A man,with,a large hat,in,the bushes,Y,X,(X p Y) p Z,TRUE,61745811.jpg,Clothing,Setting,Possession,Locus
+241,Man at the beach with two dogs.,Man,at,the beach,with,two dogs,Y,X,X (p Y) (p Z),TRUE,1075867198.jpg,Setting,Participant,Locus,Ancillary
+242,A busy downtown New York City with a taxi in the foreground.,A busy downtown New York City,with,a taxi,in,the foreground,Y,Y,X p (Y p Z),FALSE,4922420794.jpg,Landmark,Spatial,Ancillary,Locus
+243,Snowboarder in midair above snowy hill.,Snowboarder,in,midair,above,snowy hill,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3380364224.jpg,Spatial,Spatial,Locus,Locus
+244,A man on inline skates in midair.,A man,on,inline skates,in,midair,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3728015645.jpg,Vessel,Spatial,Locus,Locus
+245,A man with a camera on a crane.,A man,with,a camera,on,a crane,Y,Y,Not Sure,TRUE,243728508.jpg,Attribute,Landmark,Possession,Locus
+246,A group of people in a lake.,A group,of,people,in,a lake,N,Group of Things,(X p Y) p Z,FALSE,4777162945.jpg,Group,Setting,QuantityItem,Locus
+247,A man in a black wetsuit on a surfboard.,A man,in,a black wetsuit,on,a surfboard,Y,X,(X p Y) p Z,FALSE,3481884992.jpg,Clothing,Vessel,Possession,Locus
+248,A man in a black shirt in motion.,A man,in,a black shirt,in,motion,Y,X,(X p Y) p Z,FALSE,4346515394.jpg,Clothing,Spatial,Possession,Locus
+249,A volleyball player in a competition in France.,A volleyball player,in,a competition,in,France,N,Commonsense Transitive,X p (Y p Z),FALSE,7001163737.jpg,Activity,Setting,Locus,Locus
+250,A group of people in a building.,A group,of,people,in,a building,N,Group of Things,(X p Y) p Z,FALSE,207958110.jpg,Group,Setting,QuantityItem,Locus
+251,A group of women with black shirts.,A group,of,women,with,black shirts,N,Group of Things,(X p Y) p Z,FALSE,3002448718.jpg,Group,Clothing,QuantityItem,Possession
+252,two soccer team on a soccer field with the referee.,two soccer team,on,a soccer field,with,the referee,N,Commonsense Transitive,X (p Y) (p Z),FALSE,1771353346.jpg,Setting,Participant,Locus,Ancillary
+253,Two people in life jackets in a rowboat.,Two people,in,life jackets,in,a rowboat,Y,X,(X p Y) p Z,FALSE,3560977956.jpg,Clothing,Vessel,Possession,Locus
+254,Three friends on a stroll in the forest.,Three friends,on,a stroll,in,the forest,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3414734842.jpg,Activity,Setting,Locus,Locus
+255,A girl in a field with a yellow scarf.,A girl,in,a field,with,a yellow scarf,Y,X,X (p Y) (p Z),FALSE,2909875716.jpg,Setting,Clothing,Locus,Possession
+256,A man in a green shirt inside a large building.,A man,in,a green shirt,inside,a large building,Y,X,X (p Y) (p Z),FALSE,4980149155.jpg,Clothing,Setting,Possession,Locus
+257,Four people at a holiday party at night.,Four people,at,a holiday party,at,night,N,Commonsense Transitive,X (p Y) (p Z),FALSE,74641706.jpg,Setting,Temporal,Locus,Time
+258,children in colorful outfits on a stage.,children,in,colorful outfits,on,a stage,Y,X,(X p Y) p Z,FALSE,3514044432.jpg,Clothing,Setting,Possession,Locus
+259,Dog on the beach at sunset.,Dog,on,the beach,at,sunset,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2281006675.jpg,Setting,Temporal,Locus,Time
+260,Two men with a dolly on an escalator.,Two men,with,a dolly,on,an escalator,N,Commonsense Transitive,(X p Y) p Z,FALSE,2536965203.jpg,Attribute,Landmark,Possession,Locus
+261,A woman in a yellow shirt at a train station.,A woman,in,a yellow shirt,at,a train station,Y,X,X (p Y) (p Z),FALSE,4429770139.jpg,Clothing,Setting,Possession,Locus
+262,Little kids with their hands in the air.,Little kids,with,their hands,in,the air,Y,Y,Not Sure,FALSE,3108197858.jpg,Attribute,Spatial,PartPortion,Locus
+263,Little boy in red oversized coat in a forrest clearing.,Little boy,in,red oversized coat,in,a forrest clearing,Y,X,X (p Y) (p Z),FALSE,5152534735.jpg,Clothing,Setting,Possession,Locus
+264,A girl with a newspaper in a cafe.,A girl,with,a newspaper,in,a cafe,Y,X,X (p Y) (p Z),FALSE,2684323357.jpg,Attribute,Setting,Possession,Locus
+265,Two field hockey players with their sticks in the air.,Two field hockey players,with,their sticks,in,the air,Y,Y,Not Sure,FALSE,3556485995.jpg,Attribute,Spatial,Possession,Locus
+266,A large tent with a green cover at a campground.,A large tent,with,a green cover,at,a campground,Y,X,(X p Y) p Z,FALSE,958326692.jpg,Attribute,Setting,PartPortion,Locus
+267,Male long jumper in the sand at a meet.,Male long jumper,in,the sand,at,a meet,N,Commonsense Transitive,X (p Y) (p Z),FALSE,460007281.jpg,Setting,Activity,Locus,Locus
+268,A man in a blue shirt at a restaurant.,A man,in,a blue shirt,at,a restaurant,Y,X,(X p Y) p Z,FALSE,3670987768.jpg,Clothing,Setting,Possession,Locus
+269,A meeting in a room with six people.,A meeting,in,a room,with,six people,N,Commonsense Transitive,Not Sure,FALSE,6555213067.jpg,Setting,Participant,Locus,SocialRel
+270,Graffiti of a weasel on a wall.,Graffiti,of,a weasel,on,a wall,Y,X,(X p Y) p Z,FALSE,4719228856.jpg,Display,Medium,Topic,Locus
+271,Two younger men on the roof of a building.,Two younger men,on,the roof,of,a building,Y,Y,X p (Y p Z),FALSE,2705103507.jpg,Setting,PartWhole,Locus,PartPortion
+272,A group of musicians with instruments.,A group,of,musicians,with,instruments,N,Group of Things,(X p Y) p Z,FALSE,3208553539.jpg,Group,Instrument,QuantityItem,Possession
+273,A man on a motorcycle with a cigarette.,A man,on,a motorcycle,with,a cigarette,Y,X,X (p Y) (p Z),FALSE,196176872.jpg,Vessel,Attribute,Locus,Possession
+274,A top view of a road with pedestrians.,A top view,of,a road,with,pedestrians,N,Commonsense Transitive,X p (Y p Z),FALSE,2319389144.jpg,Display,Participant,Topic,Ancillary
+275,Woman at kite festival on boardwalk.,Woman,at,kite festival,on,boardwalk,Y,X,X (p Y) (p Z),TRUE,162152393.jpg,Setting,Setting,Locus,Locus
+276,Three kids on a scooter with three wheels.,Three kids,on,a scooter,with,three wheels,Y,Y,X p (Y p Z),FALSE,4907832234.jpg,Vessel,Attribute,Locus,PartPortion
+277,A shaggy dog with a toy in its mouth.,A shaggy dog,with,a toy,in,its mouth,Y,Y,Adjunct Clause,FALSE,2267682214.jpg,Attribute,Spatial,Possession,Locus
+278,A curly redheaded girl with a large headband in her hair.,A curly redheaded girl,with,a large headband,in,her hair,Y,Y,Adjunct Clause,FALSE,536828916.jpg,Attribute,Spatial,Possession,Locus
+279,two children in a field of red poppies.,two children,in,a field,of,red poppies,Y,Group of Things,X p (Y p Z),FALSE,3478877323.jpg,Setting,Group,Locus,Stuff
+280,Two men in their vehicles on a race car track.,Two men,in,their vehicles,on,a race car track,N,Commonsense Transitive,X (p Y) (p Z),FALSE,6924508104.jpg,Vessel,Setting,Locus,Locus
+281,Woman by green bananas at an open air market.,Woman,by,green bananas,at,an open air market,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3429351964.jpg,Landmark,Setting,Locus,Locus
+282,Black cat with mouse in mouth.,Black cat,with,mouse,in,mouth,Y,Y,Adjunct Clause,FALSE,3947306345.jpg,Participant,Spatial,Possession,Locus
+283,A hockey goalie in a game on the ice.,A hockey goalie,in,a game,on,the ice,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3342822192.jpg,Activity,Setting,Locus,Locus
+284,A group of guys on the beach.,A group,of,guys,on,the beach,N,Group of Things,(X p Y) p Z,FALSE,2316682128.jpg,Group,Setting,QuantityItem,Locus
+285,A whole bunch of people in church.,A whole bunch,of,people,in,church,N,Group of Things,(X p Y) p Z,FALSE,374538975.jpg,Group,Setting,QuantityItem,Locus
+286,A child in an orange shirt with a book.,A child,in,an orange shirt,with,a book,Y,X,(X p Y) p Z,FALSE,2667015110.jpg,Clothing,Attribute,Possession,Possession
+287,A lady in a beautiful outfit with a name tag.,A lady,in,a beautiful outfit,with,a name tag,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2572710697.jpg,Clothing,Attribute,Possession,Possession
+288,A small boat in the reflection of a large building.,A small boat,in,the reflection,of,a large building,Y,Y,X p (Y p Z),FALSE,2382000085.jpg,Display,Display,Locus,Topic
+289,A large group of people at a protest.,A large group,of,people,at,a protest,N,Group of Things,(X p Y) p Z,FALSE,3094302882.jpg,Group,Activity,QuantityItem,Locus
+290,a bunch of people at sewing competition.,a bunch,of,people,at,sewing competition,N,Group of Things,(X p Y) p Z,FALSE,7024547933.jpg,Group,Activity,QuantityItem,Locus
+291,A group of pugs in a lawn.,A group,of,pugs,in,a lawn,N,Group of Things,(X p Y) p Z,FALSE,3246804978.jpg,Group,Setting,QuantityItem,Locus
+292,a train engine with a water tower in the background.,a train engine,with,a water tower,in,the background,Y,Y,X p (Y p Z),FALSE,2228329399.jpg,Landmark,Spatial,Ancillary,Locus
+293,various elevators with people inside a hotel.,various elevators,with,people,inside,a hotel,N,Commonsense Transitive,(X p Y) p Z,FALSE,2308491551.jpg,Participant,Setting,Ancillary,Locus
+294,People in a shopping center in Asia.,People,in,a shopping center,in,Asia,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3524817073.jpg,Setting,Setting,Locus,Locus
+295,A small gathering of people on a street.,A small gathering,of,people,on,a street,N,Group of Things,Not Sure,FALSE,4826604964.jpg,Group,Setting,QuantityItem,Locus
+296,Group of people in a cafe.,Group,of,people,in,a cafe,N,Group of Things,(X p Y) p Z,FALSE,2249784123.jpg,Group,Setting,QuantityItem,Locus
+297,A small girl in a tub of water.,A small girl,in,a tub,of,water,Y,Y,X p (Y p Z),FALSE,519228867.jpg,Landmark,PartWhole,Locus,Whole
+298,A child in a pink hat on a pink surfboard.,A child,in,a pink hat,on,a pink surfboard,Y,X,X (p Y) (p Z),FALSE,515702827.jpg,Clothing,Vessel,Possession,Locus
+299,a photo shoot of a swimsuit model on the beach.,a photo shoot,of,a swimsuit model,on,the beach,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4890064956.jpg,Group,Setting,Topic,Locus
+300,Street art scribe on a wall in the city.,Street art scribe,on,a wall,in,the city,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4858721754.jpg,Medium,Setting,Medium,Locus
+301,A picture of white female statues in sunlight.,A picture,of,white female statues,in,sunlight,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4615629011.jpg,Display,Temporal,Topic,Temporal
+302,Six men in a large canoe-type boat on calm waters.,Six men,in,a large canoe-type boat,on,calm waters,N,Commonsense Transitive,(X p Y) p Z,FALSE,800173989.jpg,Vessel,Setting,Locus,Locus
+303,Man in scottish garb in a parade.,Man,in,scottish garb,in,a parade,Y,X,X p (Y p Z),FALSE,416272701.jpg,Clothing,Activity,Possession,Locus
+304,A man in midair on a skateboard.,A man,in,midair,on,a skateboard,N,Commonsense Transitive,,FALSE,2893476169.jpg,Spatial,Vessel,Locus,Locus
+305,A quiet marina with a handful of people.,A quiet marina,with,a handful,of,people,N,Group of Things,X p (Y p Z),FALSE,4951841137.jpg,Participant,Group,Ancillary,QuantityItem
+306,A girl in a pink swimsuit in a pool.,A girl,in,a pink swimsuit,in,a pool,Y,X,(X p Y) p Z,FALSE,1119463452.jpg,Clothing,Setting,Possession,Locus
+307,Two kids in a toy car at a gas station.,Two kids,in,a toy car,at,a gas station,N,Commonsense Transitive,(X p Y) p Z,FALSE,1787222774.jpg,Vessel,Setting,Locus,Locus
+308,Dog with a toy in the snow.,Dog,with,a toy,in,the snow,N,Commonsense Transitive,,FALSE,384577800.jpg,Instrument,Setting,Locus,Locus
+309,"Protesters with "" NO NEW COAL "" signs in urban area.",Protesters,with,""" NO NEW COAL "" signs",in,urban area,N,Commonsense Transitive,,FALSE,3099091086.jpg,Instrument,Setting,Possession,Locus
+310,A dog with a frisbee in its mouth.,A dog,with,a frisbee,in,its mouth,Y,Y,Adjunct Clause,FALSE,4985525121.jpg,Instrument,Spatial,Possession,Locus
+311,a lone bodyboarder with an older man in the background.,a lone bodyboarder,with,an older man,in,the background,Y,Y,Not Sure,TRUE,526955751.jpg,Participant,Spatial,Ancillary,Locus
+312,A picture of somebody under blue water.,A picture,of,somebody,under,blue water,Y,Y,X p (Y p Z),FALSE,3683644335.jpg,Display,Setting,Topic,Locus
+313,A street with a church in the background.,A street,with,a church,in,the background,Y,Y,Not Sure,TRUE,4446887023.jpg,Landmark,Spatial,Ancillary,Locus
+314,Two workers on the 4th floor of a glass room.,Two workers,on,the 4th floor,of,a glass room,Y,Y,X p (Y p Z),FALSE,2427840554.jpg,Setting,PartWhole,Locus,PartPortion
+315,Two children by a tree near some water.,Two children,by,a tree,near,some water,N,Semantic Transitive,Not Sure,FALSE,164048211.jpg,Landmark,Setting,Locus,Locus
+316,A young woman in a fashionable tennis outfit between volleys.,A young woman,in,a fashionable tennis outfit,between,volleys,Y,X,(X p Y) p Z,FALSE,23018702.jpg,Clothing,Activity,Possession,Temporal
+317,A baby in a cart on a sidewalk.,A baby,in,a cart,on,a sidewalk,N,Commonsense Transitive,,FALSE,4865409871.jpg,Vessel,Setting,Locus,Locus
+318,Crowd at a soccer match in the Netherlands.,Crowd,at,a soccer match,in,the Netherlands,N,Commonsense Transitive,,FALSE,611301340.jpg,Activity,Setting,Locus,Locus
+319,A person in a black and white shirt on a bicycle.,A person,in,a black and white shirt,on,a bicycle,Y,X,(X p Y) p Z,FALSE,3341117695.jpg,Clothing,Vessel,Possession,Locus
+320,A group of bicycle riders on street corner.,A group,of,bicycle riders,on,street corner,N,Group of Things,(X p Y) p Z,FALSE,506442511.jpg,Group,Setting,QuantityItem,Locus
+321,A shirtless man with a Pharaoh hat on his head.,A shirtless man,with,a Pharaoh hat,on,his head,Y,Y,Adjunct Clause,FALSE,4713458862.jpg,Clothing,Spatial,Possession,Locus
+322,Two young girls in the tree with their dog.,Two young girls,in,the tree,with,their dog,Y,X,Not Sure,TRUE,4656225038.jpg,Spatial,Participant,Locus,Ancillary
+323,A pilot at the window of a British Airways plane.,A pilot,at,the window,of,a British Airways plane,N,Semantic Transitive,,FALSE,3035057.jpg,Landmark,PartWhole,Locus,PartPortion
+324,three men with football in air.,three men,with,football,in,air,Y,Y,X p (Y p Z),TRUE,2955099064.jpg,Instrument,Spatial,Locus,Locus
+325,two men with a bike on a stand.,two men,with,a bike,on,a stand,Y,Y,X p (Y p Z),TRUE,4920897810.jpg,Landmark,Spatial,Ancillary,Locus
+326,A man with his hand around a woman 's throat.,A man,with,his hand,around,a woman 's throat,Y,Y,Adjunct Clause,FALSE,2204677106.jpg,Attribute,Spatial,PartPortion,Locus
+327,A beaver on the shore of a stream.,A beaver,on,the shore,of,a stream,N,Semantic Transitive,X p (Y p Z),FALSE,3422394336.jpg,Setting,PartWhole,Locus,PartPortion
+328,Two women at a food bank in Central Illinois.,Two women,at,a food bank,in,Central Illinois,N,Commonsense Transitive,,FALSE,3085594016.jpg,Setting,Setting,Locus,Locus
+329,Men on a soccer field with balls.,Men,on,a soccer field,with,balls,Y,X,X p (Y p Z),TRUE,4160956997.jpg,Setting,Attribute,Locus,Ancillary
+330,Construction in the city at night.,Construction,in,the city,at,night,N,Commonsense Transitive,,FALSE,23473996.jpg,Setting,Temporal,Locus,Time
+331,a crowd of people in a subway.,a crowd,of,people,in,a subway,N,Group of Things,(X p Y) p Z,FALSE,235074044.jpg,Group,Setting,QuantityItem,Locus
+332,A man on a bike in midair.,A man,on,a bike,in,midair,N,Commonsense Transitive,(X p Y) p Z,FALSE,3355827928.jpg,Vessel,Spatial,Locus,Locus
+333,A winter landscape with two people in the foreground.,A winter landscape,with,two people,in,the foreground,Y,Y,X p (Y p Z),FALSE,5293036215.jpg,Participant,Spatial,Ancillary,Locus
+334,A little girl on a blue slide at a playground.,A little girl,on,a blue slide,at,a playground,N,Commonsense Transitive,,FALSE,640409060.jpg,Activity,Setting,Locus,Locus
+335,Old ruins in the background of a city street.,Old ruins,in,the background,of,a city street,Y,Y,X p (Y p Z),FALSE,4690414746.jpg,Setting,Spatial,Locus,Locus
+336,A person underneath a car with a jack.,A person,underneath,a car,with,a jack,N,Commonsense Transitive,,FALSE,2092870249.jpg,Spatial,Instrument,Locus,Locus
+337,A broad shot of a busy street in a lull.,A broad shot,of,a busy street,in,a lull,Y,Y,X p (Y p Z),FALSE,3341920567.jpg,Display,Temporal,Topic,Circumstance
+338,A woman on a city street on a sunny day.,A woman,on,a city street,on,a sunny day,N,Commonsense Transitive,,FALSE,4548216727.jpg,Setting,Temporal,Locus,Temporal
+339,A guy on a bike in the forest.,A guy,on,a bike,in,the forest,N,Commonsense Transitive,(X p Y) p Z,FALSE,3330019493.jpg,Vessel,Setting,Locus,Locus
+340,One young blond female on an old ATV by a pond.,One young blond female,on,an old ATV,by,a pond,N,Commonsense Transitive,(X p Y) p Z,FALSE,128479785.jpg,Vessel,Setting,Locus,Locus
+341,Juggler on beach in blue swimsuit.,Juggler,on,beach,in,blue swimsuit,Y,X,X (p Y) (p Z),FALSE,2318502106.jpg,Setting,Clothing,Locus,Possession
+342,Walkers at an event in a park.,Walkers,at,an event,in,a park,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3498192512.jpg,Activity,Setting,Locus,Locus
+343,A boy with a metal colander on his head.,A boy,with,a metal colander,on,his head,Y,Y,Not Sure,FALSE,2423292784.jpg,Attribute,Spatial,Possession,Locus
+344,A girl in colorful clothes on the beach.,A girl,in,colorful clothes,on,the beach,Y,X,(X p Y) p Z,FALSE,318070878.jpg,Clothing,Setting,Possession,Locus
+345,Six children in a row with small musical instruments.,Six children,in,a row,with,small musical instruments,N,Commonsense Transitive,,FALSE,2650485780.jpg,Spatial,Instrument,Locus,Possession
+346,Silhouettes of people at the ocean.,Silhouettes,of,people,at,the ocean,N,Commonsense Transitive,,FALSE,4846892973.jpg,Display,Setting,Topic,Locus
+347,Oriental people on small boats in water.,Oriental people,on,small boats,in,water,N,Commonsense Transitive,,FALSE,2042765371.jpg,Vessel,Setting,Locus,Locus
+348,A man on a jet ski in the water.,A man,on,a jet ski,in,the water,N,Commonsense Transitive,,FALSE,4680389936.jpg,Vessel,Setting,Locus,Locus
+349,Two people in hockey uniforms on the ice.,Two people,in,hockey uniforms,on,the ice,Y,X,(X p Y) p Z,FALSE,3373481779.jpg,Clothing,Setting,Possession,Locus
+350,A white woman in the field with two llamas.,A white woman,in,the field,with,two llamas,N,Commonsense Transitive,,FALSE,5004301175.jpg,Setting,Participant,Locus,Ancillary
+351,Black dog with blue string in its mouth.,Black dog,with,blue string,in,its mouth,Y,Y,Adjunct Clause,FALSE,1562392511.jpg,Attribute,Spatial,Possession,Locus
+352,two white geese on the surface of the ocean.,two white geese,on,the surface,of,the ocean,Y,Y,X p (Y p Z),FALSE,3014773357.jpg,Setting,PartWhole,Locus,PartPortion
+353,Black dog in the yard at night.,Black dog,in,the yard,at,night,N,Commonsense Transitive,,FALSE,2218334049.jpg,Setting,Temporal,Locus,Time
+354,Person on a Polaris ski mobile in the snow.,Person,on,a Polaris ski mobile,in,the snow,N,Commonsense Transitive,,FALSE,437527058.jpg,Vessel,Setting,Locus,Locus
+355,The front of a very small eatery at night.,The front,of,a very small eatery,at,night,N,Commonsense Transitive,,FALSE,3749974168.jpg,Attribute,Temporal,PartPortion,Time
+356,group of people in a circle.,group,of,people,in,a circle,N,Group of Things,(X p Y) p Z,FALSE,238964239.jpg,Group,Spatial,QuantityItem,Locus
+357,A motorcyclist in a blue motorbike in a racing track.,A motorcyclist,in,a blue motorbike,in,a racing track,N,Commonsense Transitive,,FALSE,6440454931.jpg,Vessel,Setting,Locus,Locus
+358,Family in the kitchen around the counter.,Family,in,the kitchen,around,the counter,Y,X,X (p Y) (p Z),FALSE,1477503966.jpg,Setting,Spatial,Locus,Locus
+359,A gathering of young women in an oriental market.,A gathering,of,young women,in,an oriental market,N,Group of Things,(X p Y) p Z,FALSE,4690244023.jpg,Group,Setting,QuantityItem,Locus
+360,Members of a strike at Yale University.,Members,of,a strike,at,Yale University,N,Group of Things,(X p Y) p Z,FALSE,9950913.jpg,PartWhole,Setting,Org,Locus
+361,A woman with a cart of vegetables.,A woman,with,a cart,of,vegetables,Y,Y,X p (Y p Z),FALSE,439823342.jpg,Landmark,PartWhole,Possession,Whole
+362,A small baby at a park in a tube.,A small baby,at,a park,in,a tube,Y,X,X (p Y) (p Z),FALSE,3387630781.jpg,Setting,Landmark,Locus,Locus
+363,Older man in woods with plants.,Older man,in,woods,with,plants,N,Commonsense Transitive,,FALSE,2010898020.jpg,Setting,Landmark,Locus,Ancillary
+364,Three men in a field with model airplanes.,Three men,in,a field,with,model airplanes,Y,X,,FALSE,4758626595.jpg,Setting,Landmark,Locus,Ancillary
+365,No male construction workers in a work area in a city.,No male construction workers,in,a work area,in,a city,Y,Y,X p (Y p Z),FALSE,6789373753.jpg,Setting,Setting,Locus,Locus
+366,A gathering of young African males under a thatched roof.,A gathering,of,young African males,under,a thatched roof,N,Group of Things,(X p Y) p Z,FALSE,3222142529.jpg,Group,Landmark,QuantityItem,Locus
+367,Little child with blue shirt in tree.,Little child,with,blue shirt,in,tree,Y,X,(X p Y) p Z,TRUE,724530150.jpg,Clothing,Setting,Possession,Locus
+368,A man on a bike with a dog.,A man,on,a bike,with,a dog,Y,X,Not Sure,TRUE,4303789445.jpg,Vessel,Participant,Locus,Ancillary
+369,A woman with her nose in a book.,A woman,with,her nose,in,a book,Y,Y,Adjunct Clause,FALSE,497374910.jpg,Attribute,Landmark,PartPortion,Locus
+370,Window of the fancy store on the corner.,Window,of,the fancy store,on,the corner,N,Commonsense Transitive,,FALSE,4833518473.jpg,Attribute,Setting,PartPortion,Locus
+371,Two ladies at workout in mother nature.,Two ladies,at,workout,in,mother nature,N,Commonsense Transitive,,FALSE,5001895034.jpg,Activity,Setting,Locus,Locus
+372,A people in the top of mountain.,A people,in,the top,of,mountain,Y,Y,X p (Y p Z),FALSE,3827185640.jpg,Setting,Attribute,Locus,PartPortion
+373,Man in kayak with large dog.,Man,in,kayak,with,large dog,N,X,(X p Y) p Z,TRUE,515335111.jpg,Vessel,Participant,Locus,Ancillary
+374,Two people in a tent near a rock wall.,Two people,in,a tent,near,a rock wall,N,Commonsense Transitive,(X p Y) p Z,TRUE,3044745642.jpg,Setting,Landmark,Locus,Locus
+375,A baby girl with a mouthful of cereal.,A baby girl,with,a mouthful,of,cereal,Y,Y,Adjunct Clause,FALSE,3246505968.jpg,Attribute,PartWhole,Possession,QuantityItem
+376,Cyclist in snowy forest at night.,Cyclist,in,snowy forest,at,night,N,Commonsense Transitive,,FALSE,3242808166.jpg,Setting,Temporal,Locus,Time
+377,A guy on a motorcycle at a streetlight.,A guy,on,a motorcycle,at,a streetlight,N,Commonsense Transitive,,FALSE,4954417902.jpg,Vessel,Landmark,Locus,Locus
+378,A boy with rope in the woods.,A boy,with,rope,in,the woods,N,Commonsense Transitive,,FALSE,3697153626.jpg,Instrument,Setting,Possession,Locus
+379,A large construction site with many vehicles in a city.,A large construction site,with,many vehicles,in,a city,Y,X,(X p Y) p Z,FALSE,2961004039.jpg,Landmark,Setting,Ancillary,Locus
+380,Silhouettes of people in dark place.,Silhouettes,of,people,in,dark place,N,Commonsense Transitive,,FALSE,472298482.jpg,Display,Setting,Topic,Locus
+381,A street view of runners in a race.,A street view,of,runners,in,a race,Y,Y,X p (Y p Z),FALSE,263491786.jpg,Display,Activity,Topic,Locus
+382,A woman in a dress with two children.,A woman,in,a dress,with,two children,Y,X,(X p Y) p Z,FALSE,1184910489.jpg,Clothing,Participant,Possession,Ancillary
+383,A group of people at a festival.,A group,of,people,at,a festival,N,Group of Things,(X p Y) p Z,FALSE,2508837436.jpg,Group,Activity,QuantityItem,Locus
+384,A pale boy in a swimming pool with a plastic bottle.,A pale boy,in,a swimming pool,with,a plastic bottle,Y,X,X (p Y) (p Z),TRUE,300175582.jpg,Setting,Landmark,Locus,Possession
+385,A man in a red kayak in the water.,A man,in,a red kayak,in,the water,N,Commonsense Transitive,,FALSE,3563673070.jpg,Vessel,Setting,Locus,Locus
+386,A group of men on an active construction site.,A group,of,men,on,an active construction site,N,Group of Things,(X p Y) p Z,FALSE,2778965398.jpg,Group,Setting,QuantityItem,Locus
+387,A man on a ladder in tall grass.,A man,on,a ladder,in,tall grass,N,Commonsense Transitive,,FALSE,51900751.jpg,Landmark,Setting,Locus,Locus
+388,Reflection of an elderly woman in a street.,Reflection,of,an elderly woman,in,a street,N,Commonsense Transitive,,FALSE,4955299042.jpg,Display,Setting,Topic,Locus
+389,A man in a colorful costume with a trumpet.,A man,in,a colorful costume,with,a trumpet,Y,X,X (p Y) (p Z),FALSE,4588353079.jpg,Clothing,Instrument,Possession,Possession
+390,Girl with blue shirt at a protest.,Girl,with,blue shirt,at,a protest,Y,X,(X p Y) p Z,FALSE,3474912569.jpg,Clothing,Activity,Possession,Locus
+391,A bunch of people near a christmas type tree.,A bunch,of,people,near,a christmas type tree,N,Group of Things,(X p Y) p Z,FALSE,3104182973.jpg,Group,Landmark,QuantityItem,Locus
+392,A picture of the clarinet section of a band.,A picture,of,the clarinet section,of,a band,Y,Y,X p (Y p Z),FALSE,218556922.jpg,Display,PartWhole,Topic,Org
+393,A group of people in an outdoor exercise class.,A group,of,people,in,an outdoor exercise class,N,Group of Things,(X p Y) p Z,FALSE,2546110019.jpg,Group,Activity,QuantityItem,Locus
+394,A group of people in a conference.,A group,of,people,in,a conference,N,Group of Things,(X p Y) p Z,FALSE,5062544126.jpg,Group,Activity,QuantityItem,Locus
+395,A shopping center with a few people in it.,A shopping center,with,a few people,in,it,Y,Y,Adjunct Clause,FALSE,4756001299.jpg,Participant,Spatial,Ancillary,Locus
+396,A young boy in a pile of leaves.,A young boy,in,a pile,of,leaves,Y,Y,X p (Y p Z),FALSE,5043444080.jpg,Landmark,PartWhole,Locus,Stuff
+397,Three boys on a platform in the forest.,Three boys,on,a platform,in,the forest,N,Commonsense Transitive,,FALSE,2705947033.jpg,Setting,Setting,Locus,Locus
+398,A brown dog with a baseball in its mouth.,A brown dog,with,a baseball,in,its mouth,Y,Y,Adjunct Clause,FALSE,3622929632.jpg,Instrument,Spatial,Possession,Locus
+399,A man on a bike in midair.,A man,on,a bike,in,midair,N,Commonsense Transitive,,FALSE,3355827928.jpg,Vessel,Spatial,Locus,Locus
+400,A game on women volleyball in a gymnasium.,A game,on,women volleyball,in,a gymnasium,N,Commonsense Transitive,,FALSE,6638041153.jpg,Species,Setting,Species,Locus
+401,Five military personnel in blue pants with brass instruments.,Five military personnel,in,blue pants,with,brass instruments,Y,X,X (p Y) (p Z),FALSE,3653385929.jpg,Clothing,Instrument,Possession,Possession
+402,Two rock climbers near the base of a rock face.,Two rock climbers,near,the base,of,a rock face,Y,Y,X p (Y p Z),FALSE,3537218226.jpg,Landmark,PartWhole,Locus,PartPortion
+403,Three dogs in the snow by a fence.,Three dogs,in,the snow,by,a fence,N,Commonsense Transitive,,FALSE,369186134.jpg,Setting,Landmark,Locus,Locus
+404,A baby in a life jacket on a raft.,A baby,in,a life jacket,on,a raft,Y,X,,FALSE,2615811117.jpg,Clothing,Vessel,Possession,Locus
+405,Person on beach with an umbrella.,Person,on,beach,with,an umbrella,Y,X,,TRUE,2230260635.jpg,Setting,Landmark,Locus,Locus
+406,A group of football players in red and white uniforms.,A group,of,football players,in,red and white uniforms,N,Group of Things,(X p Y) p Z,FALSE,241347689.jpg,Group,Clothing,QuantityItem,Possession
+407,A group of people in protective gear.,A group,of,people,in,protective gear,N,Group of Things,(X p Y) p Z,FALSE,207930963.jpg,Group,Clothing,QuantityItem,Possession
+408,Child with a toy in his hand.,Child,with,a toy,in,his hand,Y,Y,Adjunct Clause,FALSE,2366020313.jpg,Instrument,Spatial,Possession,Locus
+409,Dog with head in snow.,Dog,with,head,in,snow,Y,Y,Adjunct Clause,FALSE,413231421.jpg,Attribute,Spatial,PartPortion,Locus
+410,A person in a red shirt on a skateboard.,A person,in,a red shirt,on,a skateboard,Y,X,(X p Y) p Z,FALSE,3240090389.jpg,Clothing,Vessel,Possession,Locus
+411,A little boy with baby food on his face.,A little boy,with,baby food,on,his face,Y,Y,Adjunct Clause,FALSE,2144846312.jpg,Attribute,Spatial,Possession,Locus
+412,A front view shot of a tourist information center at night.,A front view shot,of,a tourist information center,at,night,N,Commonsense Transitive,,FALSE,2217903873.jpg,Display,Temporal,Topic,Time
+413,A lady in a sequined hat with red face paint.,A lady,in,a sequined hat,with,red face paint,Y,X,X (p Y) (p Z),FALSE,3503624011.jpg,Clothing,Attribute,Possession,Possession
+414,A man in sunglasses on an overpass.,A man,in,sunglasses,on,an overpass,Y,X,(X p Y) p Z,FALSE,1235685934.jpg,Clothing,Setting,Possession,Locus
+415,Woman on an elliptical machine at a gym.,Woman,on,an elliptical machine,at,a gym,N,Commonsense Transitive,,FALSE,6307273092.jpg,Vessel,Setting,Locus,Locus
+416,Two young boys in the water with small surfboards.,Two young boys,in,the water,with,small surfboards,N,Commonsense Transitive,,FALSE,3328247381.jpg,Setting,Vessel,Locus,Locus
+417,Asian crowd with attractive woman in foreground.,Asian crowd,with,attractive woman,in,foreground,Y,Y,X p (Y p Z),FALSE,3545793128.jpg,Participant,Spatial,Ancillary,Locus
+418,A couple on the beach with their child.,A couple,on,the beach,with,their child,Y,X,,FALSE,1534613774.jpg,Setting,Participant,Locus,Ancillary
+419,A man with a slide in the background.,A man,with,a slide,in,the background,Y,Y,X p (Y p Z),FALSE,4845708873.jpg,Landmark,Spatial,Ancillary,Locus
+420,A group of girls on a beach.,A group,of,girls,on,a beach,N,Group of Things,(X p Y) p Z,FALSE,2723929323.jpg,Group,Setting,QuantityItem,Locus
+421,Three climbers on rocks near waterfall.,Three climbers,on,rocks,near,waterfall,N,Commonsense Transitive,,FALSE,697778778.jpg,Landmark,Landmark,Locus,Locus
+422,Heavy machinery in use at a factory.,Heavy machinery,in,use,at,a factory,Y,X,,FALSE,200553102.jpg,Activity,Setting,Locus,Locus
+423,Boys in uniform behind a ball.,Boys,in,uniform,behind,a ball,Y,X,(X p Y) p Z,FALSE,2678612999.jpg,Clothing,Landmark,Possession,Locus
+424,Performers in vintage clothing on a stage.,Performers,in,vintage clothing,on,a stage,Y,X,,FALSE,4564468036.jpg,Clothing,Setting,Possession,Locus
+425,A man in a suit by a stoplight.,A man,in,a suit,by,a stoplight,Y,X,,FALSE,2411585767.jpg,Clothing,Landmark,Possession,Locus
+426,The outside of a Asian building at night.,The outside,of,a Asian building,at,night,N,Commonsense Transitive,,FALSE,4922687043.jpg,Attribute,Temporal,PartPortion,Time
+427,A group of ducks in a field.,A group,of,ducks,in,a field,N,Group of Things,(X p Y) p Z,FALSE,824923476.jpg,Group,Setting,QuantityItem,Locus
+428,A woman in a black shirt on a bungee cord.,A woman,in,a black shirt,on,a bungee cord,Y,X,X (p Y) (p Z),FALSE,3801083035.jpg,Clothing,Activity,Possession,Locus
+429,Two people in animal suits in a square.,Two people,in,animal suits,in,a square,Y,X,,FALSE,537225246.jpg,Clothing,Setting,Possession,Locus
+430,A birds-eye view of a sidewalk with many people.,A birds-eye view,of,a sidewalk,with,many people,N,Commonsense Transitive,,FALSE,4948910881.jpg,Display,Participant,Topic,Ancillary
+431,A marathon runner with a dinosaur in the middle.,A marathon runner,with,a dinosaur,in,the middle,Y,Y,X p (Y p Z),TRUE,4591476340.jpg,Landmark,Spatial,Ancillary,Locus
+432,Man with a slight grin on his face.,Man,with,a slight grin,on,his face,Y,Y,Adjunct Clause,FALSE,4767349301.jpg,Attribute,Attribute,Possession,Characteristic
+433,A busy oriental street with a camera on a poll.,A busy oriental street,with,a camera,on,a poll,Y,Y,X p (Y p Z),FALSE,4152801351.jpg,Landmark,Spatial,Ancillary,Locus
+434,A boy in a hat on a swing.,A boy,in,a hat,on,a swing,Y,X,X (p Y) (p Z),FALSE,2777021428.jpg,Clothing,Vessel,Possession,Locus
+435,A man in a red cap with a nose ring.,A man,in,a red cap,with,a nose ring,Y,X,X (p Y) (p Z),FALSE,1167662968.jpg,Clothing,Attribute,Possession,Possession
+436,A group of teenagers near Simpsons characters.,A group,of,teenagers,near,Simpsons characters,N,Group of Things,(X p Y) p Z,FALSE,782401952.jpg,Group,Participant,QuantityItem,Ancillary
+437,dog with a red collar on a trampoline.,dog,with,a red collar,on,a trampoline,Y,X,,FALSE,3396157719.jpg,Attribute,Landmark,Possession,Locus
+438,hockey player in white uniform with stick.,hockey player,in,white uniform,with,stick,Y,X,X (p Y) (p Z),FALSE,3373481779.jpg,Clothing,Instrument,Possession,Possession
+439,A few umbrellas on a rainy day in a crowded area.,A few umbrellas,on,a rainy day,in,a crowded area,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4567985212.jpg,Temporal,Setting,Temporal,Locus
+440,The shadow of two men on rigging.,The shadow,of,two men,on,rigging,Y,Y,Not Sure,TRUE,34988312.jpg,Display,Physical Support,Topic,Locus
+441,Two men on a street underneath an umbrella.,Two men,on,a street,underneath,an umbrella,Y,X,,FALSE,4882700736.jpg,Setting,Landmark,Locus,Locus
+442,Old man in red shirt with silver umbrella.,Old man,in,red shirt,with,silver umbrella,Y,X,X (p Y) (p Z),FALSE,2341850464.jpg,Clothing,Landmark,Possession,Possession
+443,A silver statue of men on bikes.,A silver statue,of,men,on,bikes,Y,Y,Not Sure,TRUE,204886976.jpg,Display,Via,Topic,Locus
+444,Two families on a picnic with green grass.,Two families,on,a picnic,with,green grass,N,Commonsense Transitive,,FALSE,5721468367.jpg,Activity,Setting,Locus,Locus
+445,an old woman in a blue plaid shirt at an event.,an old woman,in,a blue plaid shirt,at,an event,Y,X,(X p Y) p Z,FALSE,3003936696.jpg,Clothing,Setting,Possession,Locus
+446,People in a crowd behind a yellow metal gate.,People,in,a crowd,behind,a yellow metal gate,N,Commonsense Transitive,,FALSE,2370275359.jpg,PartWhole,Landmark,Whole,Locus
+447,A brown building with graffiti on it.,A brown building,with,graffiti,on,it,Y,Y,Adjunct Clause,FALSE,2838612066.jpg,Attribute,Spatial,Possession,Locus
+448,Man in overalls with two horses.,Man,in,overalls,with,two horses,N,Commonsense Transitive,,FALSE,6164855846.jpg,Clothing,Participant,Possession,Ancillary
+449,An elderly person in a field of hay.,An elderly person,in,a field,of,hay,Y,Y,X p (Y p Z),FALSE,3826504213.jpg,Setting,PartWhole,Locus,Stuff
+450,Three boys in a building under construction.,Three boys,in,a building,under,construction,Y,Y,X p (Y p Z),FALSE,2844018783.jpg,Setting,Attribute,Locus,Characteristic
+451,A man in a paddle boat on a lake.,A man,in,a paddle boat,on,a lake,N,Commonsense Transitive,,FALSE,217838128.jpg,Activity,Setting,Locus,Locus
+452,A car with large full bags on its top.,A car,with,large full bags,on,its top,Y,Y,Adjunct Clause,FALSE,4680280693.jpg,Attribute,Spatial,Possession,Locus
+453,A Norfolk Race car with flames on the hood.,A Norfolk Race car,with,flames,on,the hood,Y,Y,Adjunct Clause,FALSE,3815669424.jpg,Attribute,Medium,Possession,Medium
+454,a lone swinger on a swing ride at the fair.,a lone swinger,on,a swing ride,at,the fair,N,Commonsense Transitive,,FALSE,2604305843.jpg,Vessel,Setting,Locus,Locus
+455,A man in a wetsuit on a surfboard.,A man,in,a wetsuit,on,a surfboard,Y,X,,FALSE,3494723363.jpg,Clothing,Vessel,Possession,Locus
+456,A man on a horse with a lasso.,A man,on,a horse,with,a lasso,Y,X,(X p Y) p Z,FALSE,4931370200.jpg,Vessel,Instrument,Locus,Possession
+457,Police in yellow jackets at a protest.,Police,in,yellow jackets,at,a protest,Y,X,(X p Y) p Z,FALSE,3504479370.jpg,Clothing,Setting,Possession,Locus
+458,A group of girls in blue outfits.,A group,of,girls,in,blue outfits,N,Group of Things,(X p Y) p Z,FALSE,2872815538.jpg,Group,Clothing,QuantityItem,Possession
+459,A child on a rock in a stream.,A child,on,a rock,in,a stream,N,Y,X p (Y p Z),FALSE,2218843713.jpg,Landmark,Setting,Locus,Locus
+460,A man in a green shirt in a hair salon.,A man,in,a green shirt,in,a hair salon,Y,X,(X p Y) p Z,FALSE,2279894890.jpg,Clothing,Setting,Possession,Locus
+461,A person on a blue bench under a blue blanket.,A person,on,a blue bench,under,a blue blanket,Y,X,Not Sure,TRUE,325576658.jpg,Landmark,Landmark,Locus,Possession
+462,A redheaded woman with a baby in a harness.,A redheaded woman,with,a baby,in,a harness,N,Semantic Transitive,(X p Y) p Z,FALSE,3274375509.jpg,Participant,Spatial,Possession,Locus
+463,a man by himself in a building.,a man,by,himself,in,a building,Y,X,Adjunct Clause,FALSE,2837480448.jpg,Attribute,Setting,Ancillary,Locus
+464,A little boy on a green sled at night.,A little boy,on,a green sled,at,night,N,Commonsense Transitive,,FALSE,3401548798.jpg,Vessel,Temporal,Locus,Time
+465,Man on four wheeler in the air.,Man,on,four wheeler,in,the air,N,Commonsense Transitive,,FALSE,109823397.jpg,Vessel,Spatial,Locus,Locus
+466,Four people in red vests on an orange boat.,Four people,in,red vests,on,an orange boat,Y,X,,FALSE,4751592213.jpg,Clothing,Vessel,Possession,Locus
+467,A small child on a tire swing in a forested field.,A small child,on,a tire swing,in,a forested field,N,Commonsense Transitive,,FALSE,2313822078.jpg,Vessel,Setting,Locus,Locus
+468,A dog with a ball in a grassy field.,A dog,with,a ball,in,a grassy field,N,Commonsense Transitive,,FALSE,3185695861.jpg,Attribute,Setting,Possession,Locus
+469,An empty street with stores with french names.,An empty street,with,stores,with,french names,Y,Y,Not Sure,TRUE,4442931243.jpg,Landmark,Attribute,Ancillary,PartPortion
+470,Two people at the base of a waterfall.,Two people,at,the base,of,a waterfall,Y,Y,X p (Y p Z),FALSE,2793597468.jpg,Landmark,PartWhole,Locus,PartPortion
+471,Two men with paddles in the water.,Two men,with,paddles,in,the water,Y,Y,Not Sure,TRUE,2892177947.jpg,Instrument,Spatial,Instrument,Locus
+472,A young child in a wagon on a sunny day.,A young child,in,a wagon,on,a sunny day,N,Commonsense Transitive,,FALSE,487652642.jpg,Vessel,Temporal,Locus,Temporal
+473,A man with a yellow balloon with his family.,A man,with,a yellow balloon,with,his family,Y,X,Adjunct Clause,FALSE,4161413089.jpg,Attribute,Participant,Possession,Ancillary
+474,Group of people by a lake.,Group,of,people,by,a lake,N,Group of Things,(X p Y) p Z,FALSE,4113033557.jpg,Group,Landmark,QuantityItem,Locus
+475,a toddler with eggs in a bowl.,a toddler,with,eggs,in,a bowl,Y,Y,Not Sure,FALSE,135200870.jpg,Landmark,Spatial,Ancillary,Locus
+476,A busy street with a lot of houses.,A busy street,with,a lot,of,houses,N,Group of Things,X p (Y p Z),FALSE,4689831601.jpg,Attribute,Group,Ancillary,QuantityItem
+477,A young women in a bright blue dress on a stage.,A young women,in,a bright blue dress,on,a stage,Y,X,X (p Y) (p Z),FALSE,7426852574.jpg,Clothing,Setting,Possession,Locus
+478,A group of people behind yellow gates.,A group,of,people,behind,yellow gates,N,Group of Things,(X p Y) p Z,FALSE,2370275359.jpg,Group,Landmark,QuantityItem,Locus
+479,An aerial view of a large group of people.,An aerial view,of,a large group,of,people,N,Group of Things,X p (Y p Z),FALSE,3527407036.jpg,Display,Group,Topic,QuantityItem
+480,A foreign woman with a basket on her head.,A foreign woman,with,a basket,on,her head,Y,Y,Adjunct Clause,FALSE,4834744984.jpg,Instrument,Spatial,Possession,Locus
+481,A woman on the beach with her dog.,A woman,on,the beach,with,her dog,N,Commonsense Transitive,,FALSE,385452927.jpg,Setting,Participant,Locus,Ancillary
+482,Group of people in a queue.,Group,of,people,in,a queue,N,Group of Things,(X p Y) p Z,FALSE,463475838.jpg,Group,Spatial,QuantityItem,Locus
+483,A Hispanic popcorn vendor on a street corner at night.,A Hispanic popcorn vendor,on,a street corner,at,night,N,Commonsense Transitive,,FALSE,4909614126.jpg,Setting,Temporal,Locus,Time
+484,A group of children in a field.,A group,of,children,in,a field,N,Group of Things,(X p Y) p Z,FALSE,1685990174.jpg,Group,Setting,QuantityItem,Locus
+485,Two dogs with a rag in their mouths.,Two dogs,with,a rag,in,their mouths,Y,Y,Adjunct Clause,FALSE,244870123.jpg,Instrument,Spatial,Possession,Locus
+486,A casino with a lot of slot machines.,A casino,with,a lot,of,slot machines,N,Group of Things,X p (Y p Z),FALSE,3158365397.jpg,Attribute,Group,Characteristic,QuantityItem
+487,A little boy with frizzy hair on a slide.,A little boy,with,frizzy hair,on,a slide,Y,X,(X p Y) p Z,FALSE,2766854400.jpg,Attribute,Landmark,PartPortion,Locus
+488,A lone protester in a black jacket on the sidewalk.,A lone protester,in,a black jacket,on,the sidewalk,Y,X,(X p Y) p Z,FALSE,3400889730.jpg,Clothing,Setting,Possession,Locus
+489,Young boy in blue shorts at the beach.,Young boy,in,blue shorts,at,the beach,Y,X,(X p Y) p Z,FALSE,823675317.jpg,Clothing,Setting,Possession,Locus
+490,three children in a field with white flowers.,three children,in,a field,with,white flowers,Y,Y,,TRUE,2506892928.jpg,Setting,Attribute,Locus,Characteristic
+491,Man in a small white boat on a lake.,Man,in,a small white boat,on,a lake,N,Commonsense Transitive,,FALSE,217583047.jpg,Activity,Setting,Locus,Locus
+492,A person on a snowmobile in mid jump.,A person,on,a snowmobile,in,mid jump,N,Commonsense Transitive,,FALSE,109738763.jpg,Vessel,Activity,Locus,Locus
+493,Person with a backpack in a field.,Person,with,a backpack,in,a field,Y,X,(X p Y) p Z,FALSE,1434005938.jpg,Attribute,Setting,Possession,Locus
+494,A competitive swimmer in a pool of water.,A competitive swimmer,in,a pool,of,water,Y,Y,X p (Y p Z),FALSE,4076444220.jpg,Setting,PartWhole,Locus,Whole
+495,A shot of shoes in water.,A shot,of,shoes,in,water,Y,Y,X p (Y p Z),FALSE,490390951.jpg,Display,Setting,Topic,Locus
+496,Person on a horse on the beach.,Person,on,a horse,on,the beach,N,Semantic Transitive,(X p Y) p Z,FALSE,3272002857.jpg,Vessel,Setting,Locus,Locus
+497,A boy in his blue swim shorts at the beach.,A boy,in,his blue swim shorts,at,the beach,Y,X,Adjunct Clause,FALSE,106490881.jpg,Clothing,Setting,Possession,Locus
+498,A group of people in a room.,A group,of,people,in,a room,N,Group of Things,(X p Y) p Z,FALSE,2600068936.jpg,Group,Setting,QuantityItem,Locus
+499,Spectators in sunglasses at an event.,Spectators,in,sunglasses,at,an event,Y,X,(X p Y) p Z,FALSE,4738781753.jpg,Attribute,Setting,Possession,Locus
+500,Busy street with pedestrians in Japan.,Busy street,with,pedestrians,in,Japan,N,Commonsense Transitive,(X p Y) p Z,FALSE,4675458058.jpg,Participant,Setting,Ancillary,Locus
+501,Several ladies with a baby in a bedroom.,Several ladies,with,a baby,in,a bedroom,N,Commonsense Transitive,,FALSE,3655207400.jpg,Participant,Setting,Ancillary,Locus
+502,A group of men with brass instruments.,A group,of,men,with,brass instruments,N,Group of Things,(X p Y) p Z,FALSE,1394796089.jpg,Group,Instrument,QuantityItem,Possession
+503,Children in swimming clothes in a field.,Children,in,swimming clothes,in,a field,Y,X,,FALSE,2276120079.jpg,Clothing,Setting,Possession,Locus
+504,An informal outdoor gathering of people around a table.,An informal outdoor gathering,of,people,around,a table,N,Commonsense Transitive,,FALSE,4883101538.jpg,Group,Landmark,QuantityItem,Locus
+505,A little boy with a yellow balloon at a fair.,A little boy,with,a yellow balloon,at,a fair,N,Commonsense Transitive,(X p Y) p Z,FALSE,213759069.jpg,Landmark,Setting,Possession,Locus
+506,Young male child in a grocery cart with food items.,Young male child,in,a grocery cart,with,food items,N,Commonsense Transitive,,FALSE,4939713092.jpg,Vessel,Attribute,Locus,Locus
+507,Brown and white dog with brown and black dog on gray sheet.,Brown and white dog,with,brown and black dog,on,gray sheet,Y,X,(X p Y) p Z,TRUE,2347921097.jpg,Participant,Setting,Ancillary,Locus
+508,Two men in a room with yellow empty beds.,Two men,in,a room,with,yellow empty beds,N,Commonsense Transitive,,FALSE,2391883944.jpg,Setting,Landmark,Locus,PartPortion
+510,A group of hockey players around a goal.,A group,of,hockey players,around,a goal,N,Group of Things,(X p Y) p Z,FALSE,3523950181.jpg,Group,Landmark,QuantityItem,Locus
+511,A woman in the bathroom in her pajamas.,A woman,in,the bathroom,in,her pajamas,Y,X,X (p Y) (p Z),FALSE,317413869.jpg,Setting,Clothing,Locus,Possession
+512,A man with a white hat on a scooter.,A man,with,a white hat,on,a scooter,Y,X,(X p Y) p Z,FALSE,3239709584.jpg,Clothing,Vessel,Possession,Locus
+513,An Asian woman in a vegetable market on a rainy day.,An Asian woman,in,a vegetable market,on,a rainy day,N,Commonsense Transitive,,FALSE,74306574.jpg,Setting,Temporal,Locus,Temporal
+514,two children inside a kitchen with straws.,two children,inside,a kitchen,with,straws,Y,X,X (p Y) (p Z),FALSE,6801411052.jpg,Setting,Instrument,Locus,Possession
+515,A man on a dirt road in a small town.,A man,on,a dirt road,in,a small town,N,Commonsense Transitive,,FALSE,294098577.jpg,Setting,Setting,Locus,Locus
+516,A large group of church choir singers on a balcony.,A large group,of,church choir singers,on,a balcony,N,Group of Things,(X p Y) p Z,FALSE,318706557.jpg,Group,Setting,QuantityItem,Locus
+517,A young man with a black cap on a green bike.,A young man,with,a black cap,on,a green bike,Y,X,(X p Y) p Z,FALSE,4977719120.jpg,Clothing,Via,Possession,Locus
+518,a woman with dishes in the dirt.,a woman,with,dishes,in,the dirt,Y,Y,X p (Y p Z),TRUE,529321454.jpg,Landmark,Setting,Ancillary,Locus
+519,A man in a martial arts uniform in midair.,A man,in,a martial arts uniform,in,midair,Y,X,(X p Y) p Z,FALSE,2894634533.jpg,Clothing,Spatial,Possession,Locus
+520,Several young men around a white bus with luggage.,Several young men,around,a white bus,with,luggage,Y,X,Not Sure,TRUE,3267847492.jpg,Landmark,Landmark,Locus,Possession
+521,Salmon on cedar planks on a grill.,Salmon,on,cedar planks,on,a grill,N,Commonsense Transitive,,FALSE,823697026.jpg,Instrument,Instrument,Locus,Locus
+522,A man with a broom on a smoky road.,A man,with,a broom,on,a smoky road,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4612733800.jpg,Instrument,Setting,Possession,Locus
+523,A woman with a tissue in her hand.,A woman,with,a tissue,in,her hand,Y,Y,Adjunct Clause,FALSE,1815242986.jpg,Attribute,Spatial,Possession,Locus
+524,A child in a fuzzy blue hat on a tricycle.,A child,in,a fuzzy blue hat,on,a tricycle,Y,X,(X p Y) p Z,FALSE,2428094795.jpg,Clothing,Vessel,Possession,Locus
+525,A catamaran on the sea in a sailing competition.,A catamaran,on,the sea,in,a sailing competition,Y,X,X (p Y) (p Z),FALSE,7436121372.jpg,Setting,Activity,Locus,Locus
+526,A man with a red flag with a bull.,A man,with,a red flag,with,a bull,N,Commonsense Transitive,(X p Y) p Z,FALSE,7860117984.jpg,Landmark,Participant,Possession,Ancillary
+527,Fat man on the beach with a stroller.,Fat man,on,the beach,with,a stroller,Y,X,X (p Y) (p Z),TRUE,3606355203.jpg,Setting,Landmark,Locus,Possession
+528,Skateboarder in midair at a park.,Skateboarder,in,midair,at,a park,N,Commonsense Transitive,,FALSE,3096918227.jpg,Spatial,Setting,Locus,Locus
+529,Person on a dirt bike in the mud.,Person,on,a dirt bike,in,the mud,N,Commonsense Transitive,,FALSE,4489812039.jpg,Vessel,Setting,Locus,Locus
+530,Three bridesmaids in pink dresses with pink bouquets.,Three bridesmaids,in,pink dresses,with,pink bouquets,Y,X,X (p Y) (p Z),FALSE,166174352.jpg,Clothing,Landmark,Possession,Possession
+531,A person in the air on a bike.,A person,in,the air,on,a bike,N,Commonsense Transitive,,FALSE,2980118787.jpg,Spatial,Via,Locus,Locus
+532,A man with two dogs on a beach.,A man,with,two dogs,on,a beach,N,Commonsense Transitive,(X p Y) p Z,FALSE,1075867198.jpg,Participant,Setting,Ancillary,Locus
+533,A large ship on the water at dusk.,A large ship,on,the water,at,dusk,N,Commonsense Transitive,(X p Y) p Z,FALSE,238512430.jpg,Setting,Temporal,Locus,Time
+534,a man in a green shirt near a orange cone.,a man,in,a green shirt,near,a orange cone,Y,X,(X p Y) p Z,FALSE,571602538.jpg,Clothing,Landmark,Possession,Locus
+535,A shot of a street scene in New York City.,A shot,of,a street scene,in,New York City,N,Commonsense Transitive,,FALSE,4922420794.jpg,Display,Setting,Topic,Locus
+536,Little kid with a bucket of roses.,Little kid,with,a bucket,of,roses,Y,Group of Things,X p (Y p Z),FALSE,77417252.jpg,Landmark,Group,Possession,QuantityItem
+537,Two people with wooden staffs in a martial arts expo.,Two people,with,wooden staffs,in,a martial arts expo,Y,X,(X p Y) p Z,TRUE,98492339.jpg,Instrument,Activity,Possession,Locus
+538,A boy in dark clothing near a fountain water spout.,A boy,in,dark clothing,near,a fountain water spout,Y,X,(X p Y) p Z,FALSE,633456174.jpg,Clothing,Landmark,Possession,Locus
+539,A man on a bike in the air.,A man,on,a bike,in,the air,N,Commonsense Transitive,,FALSE,3501781809.jpg,Vessel,Spatial,Locus,Locus
+540,an infant with a toothbrush in a sink.,an infant,with,a toothbrush,in,a sink,Y,X,Not Sure,TRUE,2888808511.jpg,Instrument,Spatial,Instrument,Locus
+541,Four men at a coffee kiosk on a city sidewalk.,Four men,at,a coffee kiosk,on,a city sidewalk,N,Commonsense Transitive,X p (Y p Z),FALSE,4702314317.jpg,Landmark,Setting,Locus,Locus
+542,A man in a yellow excavator on a construction site.,A man,in,a yellow excavator,on,a construction site,N,Commonsense Transitive,,FALSE,3937269663.jpg,Vessel,Setting,Locus,Locus
+543,A bunch of dogs on a beach.,A bunch,of,dogs,on,a beach,N,Group of Things,(X p Y) p Z,FALSE,3324056835.jpg,Group,Setting,QuantityItem,Locus
+544,three men in a boat on the water.,three men,in,a boat,on,the water,N,Commonsense Transitive,,FALSE,7171239994.jpg,Vessel,Setting,Locus,Locus
+545,A young girl on her bike in her underwear.,A young girl,on,her bike,in,her underwear,Y,X,X (p Y) (p Z),FALSE,4716415629.jpg,Vessel,Clothing,Locus,Possession
+546,A boy in a pile of mud.,A boy,in,a pile,of,mud,Y,Y,X p (Y p Z),FALSE,2470519275.jpg,Setting,PartWhole,Locus,Stuff
+547,People with a spotlight on them.,People,with,a spotlight,on,them,Y,Y,Adjunct Clause,FALSE,4267222130.jpg,Attribute,Medium,Characteristic,Locus
+548,Man in white boxer shorts on rollerskates.,Man,in,white boxer shorts,on,rollerskates,Y,X,(X p Y) p Z,FALSE,258083997.jpg,Clothing,Vessel,Possession,Locus
+549,A baby in a bathtub with a wet hair mohawk.,A baby,in,a bathtub,with,a wet hair mohawk,Y,X,Not Sure,FALSE,3384743985.jpg,Setting,Attribute,Locus,PartPortion
+550,A man in a blue apron in a kitchen.,A man,in,a blue apron,in,a kitchen,Y,X,(X p Y) p Z,FALSE,4080351447.jpg,Clothing,Setting,Possession,Locus
+551,A dog with a Frisbee in the snow.,A dog,with,a Frisbee,in,the snow,Y,X,Not Sure,TRUE,309049466.jpg,Instrument,Setting,Possession,Locus
+552,little boy on beach with yellow shovel.,little boy,on,beach,with,yellow shovel,Y,X,X (p Y) (p Z),FALSE,2940427692.jpg,Setting,Instrument,Locus,Possession
+553,Two boys in a pool with two tube rafts.,Two boys,in,a pool,with,two tube rafts,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3460458114.jpg,Setting,Vessel,Locus,Instrument
+554,Picture of a hotdog vendor in the street.,Picture,of,a hotdog vendor,in,the street,Y,Y,X p (Y p Z),FALSE,1749702972.jpg,Display,Setting,Topic,Locus
+555,a man on a bike in the city area.,a man,on,a bike,in,the city area,N,Commonsense Transitive,,FALSE,4923272678.jpg,Vessel,Setting,Locus,Locus
+556,A child in a saucer in the snow.,A child,in,a saucer,in,the snow,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3401548798.jpg,Vessel,Setting,Locus,Locus
+557,a street with a crowd of people.,a street,with,a crowd,of,people,Y,Group of Things,X p (Y p Z),FALSE,4890158457.jpg,Participant,Group,Ancillary,QuantityItem
+558,A painting of a busy street by Oxford Circus Station.,A painting,of,a busy street,by,Oxford Circus Station,Y,Y,Not Sure,TRUE,4612024952.jpg,Display,Setting,Topic,Locus
+559,Toddler with something in his mouth.,Toddler,with,something,in,his mouth,Y,Y,Adjunct Clause,FALSE,5891971963.jpg,Attribute,Spatial,Possession,Locus
+560,A singer on a stage with a white shirt.,A singer,on,a stage,with,a white shirt,Y,X,X (p Y) (p Z),FALSE,1101923011.jpg,Setting,Clothing,Locus,Possession
+561,Three little boys on a float in a river.,Three little boys,on,a float,in,a river,N,Commonsense Transitive,,FALSE,527272653.jpg,Vessel,Setting,Locus,Locus
+562,A photo of a train platform on a chilly day.,A photo,of,a train platform,on,a chilly day,Y,Y,X p (Y p Z),FALSE,3107513635.jpg,Display,Temporal,Topic,Temporal
+563,A man in yellow rain gear on a boat.,A man,in,yellow rain gear,on,a boat,Y,X,,FALSE,3053791069.jpg,Clothing,Vessel,Possession,Locus
+564,A man with a GNC store in the background.,A man,with,a GNC store,in,the background,Y,Y,X p (Y p Z),FALSE,4589015431.jpg,Landmark,Spatial,Ancillary,Locus
+565,A woman in a headscarf in the desert.,A woman,in,a headscarf,in,the desert,Y,X,(X p Y) p Z,FALSE,263231469.jpg,Clothing,Setting,Possession,Locus
+566,Two men on a raft with a sofa.,Two men,on,a raft,with,a sofa,N,Commonsense Transitive,Not Sure,TRUE,3772503225.jpg,Vessel,Attribute,Locus,Ancillary
+567,A picture of the anatomy of a hand.,A picture,of,the anatomy,of,a hand,Y,Y,X p (Y p Z),FALSE,2151300603.jpg,Display,Attribute,Topic,Theme
+568,A hectic race between cowboys at the rodeo.,A hectic race,between,cowboys,at,the rodeo,N,Commonsense Transitive,,FALSE,4764975754.jpg,Activity,Setting,Agent,Locus
+569,a person on a red atv on two wheels.,a person,on,a red atv,on,two wheels,N,Commonsense Transitive,,FALSE,7503435144.jpg,Vessel,Spatial,Locus,Locus
+570,A dog in a field of colorful flowers.,A dog,in,a field,of,colorful flowers,Y,Y,X p (Y p Z),FALSE,2053441349.jpg,Setting,PartWhole,Locus,Stuff
+571,Negro Boy in homemade boat on the water.,Negro Boy,in,homemade boat,on,the water,N,Commonsense Transitive,,FALSE,194702176.jpg,Vessel,Setting,Locus,Locus
+572,A bus with people on it.,A bus,with,people,on,it,Y,Y,Adjunct Clause,FALSE,2865736256.jpg,Participant,Spatial,Ancillary,Locus
+573,A woman on a computer at a desk.,A woman,on,a computer,at,a desk,N,Commonsense Transitive,,FALSE,298650667.jpg,Activity,Setting,Locus,Locus
+574,A brown and white dog with a Frisbee in his mouth.,A brown and white dog,with,a Frisbee,in,his mouth,Y,Y,Adjunct Clause,FALSE,2525270674.jpg,Attribute,Spatial,Possession,Locus
+575,People on stilts in a parade.,People,on,stilts,in,a parade,N,Commonsense Transitive,,FALSE,4669564767.jpg,Physical Support,Activity,Locus,Locus
+576,Men of asian descent in an alleyway.,Men,of,asian descent,in,an alleyway,Y,X,(X p Y) p Z,FALSE,3524817073.jpg,Attribute,Setting,Characteristic,Locus
+577,A group of people at a wedding.,A group,of,people,at,a wedding,N,Group of Things,(X p Y) p Z,FALSE,2524768589.jpg,Group,Activity,QuantityItem,Locus
+578,Lady in black hoolahoops on the street.,Lady,in,black hoolahoops,on,the street,Y,X,(X p Y) p Z,FALSE,2772532341.jpg,Activity,Setting,Locus,Locus
+579,A boy in a blue shirt on a computer.,A boy,in,a blue shirt,on,a computer,Y,X,(X p Y) p Z,FALSE,3713632593.jpg,Clothing,Activity,Possession,Locus
+580,A carnival ride with five people on it.,A carnival ride,with,five people,on,it,Y,Y,Adjunct Clause,FALSE,2705925646.jpg,Participant,Spatial,Ancillary,Locus
+581,A man in a orange helmet on building.,A man,in,a orange helmet,on,building,Y,X,(X p Y) p Z,FALSE,3711344791.jpg,Clothing,Setting,Possession,Locus
+582,The Orient Hotel on an empty street at night.,The Orient Hotel,on,an empty street,at,night,N,Commonsense Transitive,,FALSE,4862804270.jpg,Setting,Temporal,Locus,Time
+583,group of people at train station.,group,of,people,at,train station,N,Group of Things,(X p Y) p Z,FALSE,3769486949.jpg,Group,Setting,QuantityItem,Locus
+584,Four Walmart shoppers in a deep discussion in the grocery section.,Four Walmart shoppers,in,a deep discussion,in,the grocery section,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2127166904.jpg,Activity,Setting,Locus,Locus
+585,A man on a street with his yellow bike.,A man,on,a street,with,his yellow bike,Y,X,,FALSE,3039214579.jpg,Setting,Landmark,Locus,Ancillary
+586,Asian fruit stand on the street at night.,Asian fruit stand,on,the street,at,night,N,Commonsense Transitive,,FALSE,4979962304.jpg,Setting,Temporal,Locus,Time
+587,A body of water at sunset.,A body,of,water,at,sunset,N,Commonsense Transitive,(X p Y) p Z,FALSE,2900274587.jpg,PartWhole,Temporal,Whole,Time
+588,A bunch of people at the beach.,A bunch,of,people,at,the beach,N,Group of Things,(X p Y) p Z,FALSE,442594271.jpg,Group,Setting,QuantityItem,Locus
+589,A girl with a giant bucket of flowers.,A girl,with,a giant bucket,of,flowers,Y,Y,X p (Y p Z),FALSE,77417252.jpg,Attribute,PartWhole,Possession,Whole
+590,A person in a helmet on a motorcycle.,A person,in,a helmet,on,a motorcycle,Y,X,(X p Y) p Z,FALSE,4771783770.jpg,Clothing,Vessel,Possession,Locus
+591,Many people in formation on a field.,Many people,in,formation,on,a field,N,Commonsense Transitive,(X p Y) p Z,FALSE,3523559027.jpg,Spatial,Setting,Locus,Locus
+592,Group of children in the street.,Group,of,children,in,the street,N,Group of Things,(X p Y) p Z,FALSE,3547647914.jpg,Group,Setting,QuantityItem,Locus
+593,Display of cartoon characters in museum.,Display,of,cartoon characters,in,museum,Y,X,(X p Y) p Z,TRUE,3798412244.jpg,Display,Setting,Topic,Locus
+594,People in a foreign country on a pathway.,People,in,a foreign country,on,a pathway,Y,X,X (p Y) (p Z),FALSE,1318903794.jpg,Setting,Setting,Locus,Locus
+595,A group of soldiers in white hats.,A group,of,soldiers,in,white hats,N,Group of Things,(X p Y) p Z,FALSE,47136688.jpg,Group,Clothing,QuantityItem,Possession
+596,Two bicycle riders in twilight on the shore.,Two bicycle riders,in,twilight,on,the shore,N,Commonsense Transitive,,FALSE,3234401637.jpg,Temporal,Setting,Temporal,Locus
+597,A girl with black hair in a swimming pool.,A girl,with,black hair,in,a swimming pool,Y,X,(X p Y) p Z,FALSE,6556864817.jpg,Attribute,Setting,Possession,Locus
+598,An archeologist with a shovel at an excavation site.,An archeologist,with,a shovel,at,an excavation site,N,Commonsense Transitive,(X p Y) p Z,FALSE,175826463.jpg,Instrument,Setting,Possession,Locus
+599,Several people at a table with laptops.,Several people,at,a table,with,laptops,N,Commonsense Transitive,,FALSE,299265726.jpg,Spatial,Instrument,Locus,Instrument
+600,A dog on a leash near a tree.,A dog,on,a leash,near,a tree,Y,X,(X p Y) p Z,FALSE,2759813381.jpg,Attribute,Landmark,Possession,Locus
+601,A group of people in a bar.,A group,of,people,in,a bar,N,Group of Things,(X p Y) p Z,FALSE,2087423271.jpg,Group,Setting,QuantityItem,Locus
+602,a group of girls at talent show.,a group,of,girls,at,talent show,N,Group of Things,(X p Y) p Z,FALSE,4697178028.jpg,Group,Activity,QuantityItem,Locus
+603,A young girl in a red dress in midair.,A young girl,in,a red dress,in,midair,Y,X,(X p Y) p Z,FALSE,3520869880.jpg,Clothing,Spatial,Possession,Locus
+604,Man on bike in mountains.,Man,on,bike,in,mountains,N,Commonsense Transitive,(X p Y) p Z,FALSE,95728660.jpg,Vessel,Setting,Locus,Locus
+605,A foreign county with children on moped.,A foreign county,with,children,on,moped,Y,Y,X p (Y p Z),FALSE,2898332758.jpg,Participant,Vessel,Ancillary,Locus
+606,A boy with a hat in a cage-style outdoor gym.,A boy,with,a hat,in,a cage-style outdoor gym,Y,X,(X p Y) p Z,FALSE,3214576889.jpg,Clothing,Setting,Possession,Locus
+607,a man in green pants on a bicycle.,a man,in,green pants,on,a bicycle,Y,X,(X p Y) p Z,FALSE,4808316459.jpg,Clothing,Vessel,Possession,Locus
+608,A dog with a yellow toy in its mouth.,A dog,with,a yellow toy,in,its mouth,Y,Y,Adjunct Clause,FALSE,2243904502.jpg,Attribute,Spatial,Possession,Locus
+609,A woman in a blue shirt in the wild.,A woman,in,a blue shirt,in,the wild,Y,X,(X p Y) p Z,FALSE,3826425403.jpg,Clothing,Setting,Possession,Locus
+610,A baby in a blue jumper in a leather swing.,A baby,in,a blue jumper,in,a leather swing,Y,X,(X p Y) p Z,FALSE,2336606243.jpg,Clothing,Vessel,Possession,Locus
+611,Little girl in pink coat on a swing.,Little girl,in,pink coat,on,a swing,Y,X,(X p Y) p Z,FALSE,3477315700.jpg,Clothing,Vessel,Possession,Locus
+612,A shot of a few people in a laundromat.,A shot,of,a few people,in,a laundromat,Y,Y,X p (Y p Z),FALSE,2929181389.jpg,Display,Setting,Topic,Locus
+613,Busy intersection in the summer time in a city.,Busy intersection,in,the summer time,in,a city,N,Commonsense Transitive,,FALSE,1174629344.jpg,Temporal,Setting,Time,Locus
+614,Baby in playpen with wide eyes.,Baby,in,playpen,with,wide eyes,Y,X,X (p Y) (p Z),FALSE,2095007523.jpg,Landmark,Attribute,Locus,PartPortion
+615,a baby in a pot on a stove.,a baby,in,a pot,on,a stove,N,Commonsense Transitive,,FALSE,3308612894.jpg,Spatial,Landmark,Locus,Locus
+616,A crowd of people at the airport.,A crowd,of,people,at,the airport,N,Group of Things,(X p Y) p Z,FALSE,467679857.jpg,Group,Setting,QuantityItem,Locus
+617,A bunch of boats in the nice blue water.,A bunch,of,boats,in,the nice blue water,N,Group of Things,(X p Y) p Z,FALSE,6952893010.jpg,Group,Setting,QuantityItem,Locus
+618,A group of basketball players in a huddle.,A group,of,basketball players,in,a huddle,N,Group of Things,(X p Y) p Z,FALSE,3435653630.jpg,Group,Spatial,QuantityItem,Locus
+619,small boy with a life vest in shallow water.,small boy,with,a life vest,in,shallow water,Y,X,(X p Y) p Z,TRUE,4679736464.jpg,Clothing,Setting,Possession,Locus
+620,Two children in green plastic boat on lawn.,Two children,in,green plastic boat,on,lawn,N,Commonsense Transitive,,FALSE,3148286846.jpg,Vessel,Setting,Locus,Locus
+621,Young man in gold helmet with red fringe.,Young man,in,gold helmet,with,red fringe,Y,Y,X p (Y p Z),FALSE,3649384501.jpg,Clothing,Attribute,Possession,PartPortion
+622,A group of girls in a huddle.,A group,of,girls,in,a huddle,N,Group of Things,(X p Y) p Z,FALSE,2721954475.jpg,Group,Spatial,QuantityItem,Locus
+623,Several people on a stage with a blue background.,Several people,on,a stage,with,a blue background,N,Commonsense Transitive,,FALSE,3749668646.jpg,Setting,Attribute,Locus,PartPortion
+624,The lights at night in the city.,The lights,at,night,in,the city,N,Commonsense Transitive,,FALSE,4311708229.jpg,Temporal,Setting,Time,Locus
+625,Three adolescent boys on computers in a room.,Three adolescent boys,on,computers,in,a room,N,Commonsense Transitive,,FALSE,2105893101.jpg,Activity,Setting,Locus,Locus
+626,A child with a green bucket on the beach.,A child,with,a green bucket,on,the beach,N,Commonsense Transitive,(X p Y) p Z,FALSE,3544233095.jpg,Landmark,Setting,Possession,Locus
+627,A woman with a camera on a foggy day.,A woman,with,a camera,on,a foggy day,N,Commonsense Transitive,X (p Y) (p Z),FALSE,4478794627.jpg,Attribute,Temporal,Possession,Temporal
+628,A group of children in African clothing.,A group,of,children,in,African clothing,N,Group of Things,(X p Y) p Z,FALSE,3159569570.jpg,Group,Clothing,QuantityItem,Possession
+629,Dog on a red leash with a woman.,Dog,on,a red leash,with,a woman,Y,X,X (p Y) (p Z),FALSE,394463341.jpg,Attribute,Participant,Possession,Ancillary
+630,A boy in a blue jacket on a subway train.,A boy,in,a blue jacket,on,a subway train,Y,X,(X p Y) p Z,FALSE,3302471503.jpg,Clothing,Vessel,Possession,Locus
+631,A crowd of girls at a concert.,A crowd,of,girls,at,a concert,N,Group of Things,(X p Y) p Z,FALSE,3561130207.jpg,Group,Activity,QuantityItem,Locus
+632,A man in fishing overalls in the water.,A man,in,fishing overalls,in,the water,Y,X,(X p Y) p Z,FALSE,937559727.jpg,Clothing,Setting,Possession,Locus
+633,Two people in Africa with a homemade toy car.,Two people,in,Africa,with,a homemade toy car,Y,X,X (p Y) (p Z),FALSE,458833944.jpg,Setting,Landmark,Locus,Ancillary
+634,Two monks in long white robes in a religious ceremony.,Two monks,in,long white robes,in,a religious ceremony,Y,X,(X p Y) p Z,FALSE,4738236580.jpg,Clothing,Activity,Possession,Locus
+635,Three people around large containers of shoes.,Three people,around,large containers,of,shoes,Y,Group of Things,X p (Y p Z),FALSE,287257735.jpg,Spatial,Group,Locus,Stuff
+636,A couple of travelers in a train station.,A couple,of,travelers,in,a train station,N,Group of Things,(X p Y) p Z,FALSE,4980149155.jpg,Group,Setting,QuantityItem,Locus
+637,Two contractors at work behind a white mailbox.,Two contractors,at,work,behind,a white mailbox,N,X,X (p Y) (p Z),FALSE,3890223491.jpg,Activity,Landmark,Locus,Locus
+638,2 men with guitars in a music place.,2 men,with,guitars,in,a music place,N,Commonsense Transitive,,FALSE,3335035034.jpg,Instrument,Setting,Possession,Locus
+639,A crowd of people in a city neighborhood.,A crowd,of,people,in,a city neighborhood,N,Group of Things,(X p Y) p Z,FALSE,4688196032.jpg,Group,Setting,QuantityItem,Locus
+640,Three people in jackets at a rocky beach.,Three people,in,jackets,at,a rocky beach,Y,X,(X p Y) p Z,FALSE,244760289.jpg,Clothing,Setting,Possession,Locus
+641,Several construction workers at work on a city walkway.,Several construction workers,at,work,on,a city walkway,Y,X,Not Sure,TRUE,1720431026.jpg,Activity,Setting,Locus,Locus
+642,A group of people in a street marketplace.,A group,of,people,in,a street marketplace,N,Group of Things,(X p Y) p Z,FALSE,4695723369.jpg,Group,Setting,QuantityItem,Locus
+643,a group of people on a medal walkway.,a group,of,people,on,a medal walkway,N,Group of Things,(X p Y) p Z,FALSE,4690951134.jpg,Group,Setting,QuantityItem,Locus
+644,A group of women at a knitting class.,A group,of,women,at,a knitting class,N,Group of Things,(X p Y) p Z,FALSE,2250580906.jpg,Group,Activity,QuantityItem,Locus
+645,A person in makeup in a traditional ceremony.,A person,in,makeup,in,a traditional ceremony,N,Commonsense Transitive,X (p Y) (p Z),FALSE,2937606915.jpg,Attribute,Activity,Possession,Locus
+646,A man with sunglasses in a pink shirt.,A man,with,sunglasses,in,a pink shirt,Y,X,(X p Y) p Z,FALSE,2841449931.jpg,Attribute,Clothing,Possession,Possession
+647,A man on a yellow and green surfboard near shore.,A man,on,a yellow and green surfboard,near,shore,N,Commonsense Transitive,,FALSE,6441444261.jpg,Vessel,Setting,Locus,Locus
+648,A crowd of people around a bike rail.,A crowd,of,people,around,a bike rail,N,Group of Things,(X p Y) p Z,FALSE,4690242705.jpg,Group,Landmark,QuantityItem,Locus
+649,A group of people in a sack race.,A group,of,people,in,a sack race,N,Group of Things,(X p Y) p Z,FALSE,202440477.jpg,Group,Activity,QuantityItem,Locus
+650,A street shot of people in an Asian country.,A street shot,of,people,in,an Asian country,Y,Y,X p (Y p Z),FALSE,4756060669.jpg,Display,Setting,Topic,Locus
+651,A group of people in a bicycle race.,A group,of,people,in,a bicycle race,N,Group of Things,(X p Y) p Z,FALSE,2708176152.jpg,Group,Activity,QuantityItem,Locus
+652,A group of people at a freecycle meeting.,A group,of,people,at,a freecycle meeting,N,Group of Things,(X p Y) p Z,FALSE,3190267445.jpg,Group,Activity,QuantityItem,Locus
+653,A photographer at work at a golf event.,A photographer,at,work,at,a golf event,Y,X,,FALSE,2401027304.jpg,Activity,Setting,Locus,Locus
+654,A crowd of people on a busy street.,A crowd,of,people,on,a busy street,N,Group of Things,(X p Y) p Z,FALSE,466761566.jpg,Group,Setting,QuantityItem,Locus
+655,Construction workers on site near a railroad track.,Construction workers,on,site,near,a railroad track,N,Commonsense Transitive,,FALSE,567909573.jpg,Setting,Landmark,Locus,Locus
+656,A large amount of people at an outdoor festival.,A large amount,of,people,at,an outdoor festival,N,Group of Things,(X p Y) p Z,FALSE,1409731198.jpg,Group,Activity,QuantityItem,Locus
+657,A group of firemen on a hydraulic lift.,A group,of,firemen,on,a hydraulic lift,N,Group of Things,(X p Y) p Z,FALSE,3735771637.jpg,Group,Vessel,QuantityItem,Locus
+658,A crowd of people at a Jewish celebration.,A crowd,of,people,at,a Jewish celebration,N,Group of Things,(X p Y) p Z,FALSE,85014310.jpg,Group,Activity,QuantityItem,Locus
+659,A man with tattoos at a costume party.,A man,with,tattoos,at,a costume party,N,X,(X p Y) p Z,FALSE,2992217972.jpg,Attribute,Activity,Possession,Locus
+660,Two students at work in a science class.,Two students,at,work,in,a science class,Y,X,,FALSE,7027883609.jpg,Activity,Setting,Locus,Locus
+661,A group of people in a small plaza.,A group,of,people,in,a small plaza,N,Group of Things,(X p Y) p Z,FALSE,3748769937.jpg,Group,Setting,QuantityItem,Locus
+662,A person in midair on a yellow motorcycle.,A person,in,midair,on,a yellow motorcycle,Y,X,X (p Y) (p Z),FALSE,640053014.jpg,Spatial,Vessel,Locus,Locus
+663,A man with wine near a Christmas tree.,A man,with,wine,near,a Christmas tree,Y,X,,TRUE,4355004220.jpg,Attribute,Landmark,Possession,Locus
+664,A group of people at an olympic event.,A group,of,people,at,an olympic event,N,Group of Things,(X p Y) p Z,FALSE,2845078659.jpg,Group,Activity,QuantityItem,Locus
+665,A crowd of people in an Asian country.,A crowd,of,people,in,an Asian country,N,Group of Things,(X p Y) p Z,FALSE,4951566705.jpg,Group,Setting,QuantityItem,Locus
+666,A crowd of people in an outdoor area.,A crowd,of,people,in,an outdoor area,N,Group of Things,(X p Y) p Z,FALSE,4676386270.jpg,Group,Setting,QuantityItem,Locus
+667,A bunch of people on a dance floor.,A bunch,of,people,on,a dance floor,N,Group of Things,(X p Y) p Z,FALSE,2525578978.jpg,Group,Setting,QuantityItem,Locus
+668,A gathering of people at a small concert.,A gathering,of,people,at,a small concert,N,Group of Things,(X p Y) p Z,FALSE,288192537.jpg,Group,Activity,QuantityItem,Locus
+669,A group of motorcyclists on a sunny day.,A group,of,motorcyclists,on,a sunny day,N,Group of Things,(X p Y) p Z,FALSE,252151991.jpg,Group,Temporal,QuantityItem,Temporal
+670,A group of men in an art gallery.,A group,of,men,in,an art gallery,N,Group of Things,(X p Y) p Z,FALSE,2707835735.jpg,Group,Setting,QuantityItem,Locus
+671,a lot of people at a street venue.,a lot,of,people,at,a street venue,N,Group of Things,(X p Y) p Z,FALSE,4658745957.jpg,Group,Setting,QuantityItem,Locus
+672,A group of ladies in a yoga pose.,A group,of,ladies,in,a yoga pose,N,Group of Things,(X p Y) p Z,FALSE,3094107069.jpg,Group,Spatial,QuantityItem,Locus
+673,A crowd of people at an outdoor event.,A crowd,of,people,at,an outdoor event,N,Group of Things,(X p Y) p Z,FALSE,960092.jpg,Group,Activity,QuantityItem,Locus
+674,A team of people on a bike race.,A team,of,people,on,a bike race,N,Group of Things,(X p Y) p Z,FALSE,7062352447.jpg,Group,Activity,OrgMember,Locus
+675,A lot of firemen by a car crash.,A lot,of,firemen,by,a car crash,N,Group of Things,(X p Y) p Z,FALSE,4644961410.jpg,Group,Landmark,QuantityItem,Locus
+676,A group of people on a mountain trail.,A group,of,people,on,a mountain trail,N,Group of Things,(X p Y) p Z,FALSE,3105743276.jpg,Group,Setting,QuantityItem,Locus
+677,Young kid in pajamas near the Christmas tree.,Young kid,in,pajamas,near,the Christmas tree,Y,X,X (p Y) (p Z),FALSE,3138018309.jpg,Clothing,Landmark,Possession,Locus
+678,A man on inline-skates at a skate park.,A man,on,inline-skates,at,a skate park,N,Commonsense Transitive,X (p Y) (p Z),FALSE,3625049113.jpg,Vessel,Setting,Locus,Locus
+679,Some kind of gathering in a foreign land.,Some kind,of,gathering,in,a foreign land,N,Commonsense Transitive,(X p Y) p Z,FALSE,3248869467.jpg,Species,Setting,Species,Locus
+680,A crowd of people at an outdoor festival.,A crowd,of,people,at,an outdoor festival,N,Group of Things,(X p Y) p Z,FALSE,4775810124.jpg,Group,Activity,QuantityItem,Locus
+681,A bunch of people at a dog show.,A bunch,of,people,at,a dog show,N,Group of Things,(X p Y) p Z,FALSE,4360937435.jpg,Group,Activity,QuantityItem,Locus
+682,A girl at bat in a softball game.,A girl,at,bat,in,a softball game,Y,X,Not Sure,FALSE,3513362553.jpg,Activity,Activity,Locus,Locus
+683,A lot of people in their daily lives.,A lot,of,people,in,their daily lives,N,Group of Things,(X p Y) p Z,FALSE,8144714172.jpg,Group,Activity,QuantityItem,Locus
+684,A group of people on a boat tour.,A group,of,people,on,a boat tour,N,Group of Things,(X p Y) p Z,FALSE,275202755.jpg,Group,Activity,QuantityItem,Locus
+685,A nearly monochromatic picture of a gorgeous old city street at sunset.,A nearly monochromatic picture,of,a gorgeous old city street,at,sunset,N,Commonsense Transitive,,FALSE,4888243690.jpg,Display,Temporal,Topic,Time
+686,A couple of patron at a jazz club.,A couple,of,patron,at,a jazz club,N,Group of Things,(X p Y) p Z,FALSE,2288988751.jpg,Group,Setting,QuantityItem,Locus
+687,A group of people near a fishing port.,A group,of,people,near,a fishing port,N,Group of Things,(X p Y) p Z,FALSE,267223366.jpg,Group,Setting,QuantityItem,Locus
+688,A construction crew on site near a work truck.,A construction crew,on,site,near,a work truck,N,Commonsense Transitive,,FALSE,6378330987.jpg,Setting,Landmark,Locus,Locus
+689,A large crowd of people at an outdoor event.,A large crowd,of,people,at,an outdoor event,N,Group of Things,(X p Y) p Z,FALSE,4549641134.jpg,Group,Activity,QuantityItem,Locus
+690,A man in a green and silver Mardi Gras costume in a parade.,A man,in,a green and silver Mardi Gras costume,in,a parade,Y,X,,FALSE,3685328542.jpg,Clothing,Activity,Possession,Locus
+691,Woman at the beach with a small girl.,Woman,at,the beach,with,a small girl,N,X,,FALSE,2658667254.jpg,Setting,Participant,Locus,Ancillary
+692,Workers in bright orange vests on the railway platform.,Workers,in,bright orange vests,on,the railway platform,Y,X,(X p Y) p Z,FALSE,2537620224.jpg,Clothing,Setting,Possession,Locus
+693,Excavation of the ruins of a ancient temple.,Excavation,of,the ruins,of,a ancient temple,N,Commonsense Transitive,,FALSE,3704588601.jpg,ObjectOfVerb,PartWhole,Theme,Identity
+694,Walkers on a concrete boardwalk under a blue sky.,Walkers,on,a concrete boardwalk,under,a blue sky,N,Commonsense Transitive,,FALSE,824123145.jpg,Setting,Temporal,Locus,Temporal
+695,Workers in baseball hats in their bright office.,Workers,in,baseball hats,in,their bright office,Y,X,Not Sure,FALSE,4201682728.jpg,Clothing,Setting,Possession,Locus
+696,People in a park near a refreshment stand.,People,in,a park,near,a refreshment stand,Y,X,,FALSE,1433149277.jpg,Setting,Landmark,Locus,Locus
+697,Woman on a fitness machine in an untidy house.,Woman,on,a fitness machine,in,an untidy house,N,Commonsense Transitive,,FALSE,581630745.jpg,Activity,Setting,Locus,Locus
+698,Child on a small motorbike near a small pond.,Child,on,a small motorbike,near,a small pond,N,Commonsense Transitive,,FALSE,128479785.jpg,Vessel,Setting,Locus,Locus
+699,Kids on a set of red monkey bars.,Kids,on,a set,of,red monkey bars,Y,Group of Things,X p (Y p Z),FALSE,4469153514.jpg,Activity,Group,Locus,Stuff
+700,Women on a swing ride at an amusement park.,Women,on,a swing ride,at,an amusement park,N,Commonsense Transitive,,FALSE,6218721441.jpg,Vessel,Setting,Locus,Locus
+701,Children on a ride at an amusement park.,Children,on,a ride,at,an amusement park,N,Commonsense Transitive,,FALSE,2693539377.jpg,Vessel,Setting,Locus,Locus
+702,Picture of a guy at a gas station.,Picture,of,a guy,at,a gas station,Y,Y,X p (Y p Z),FALSE,4482794481.jpg,Display,Setting,Topic,Locus
+703,Person in the midst of a ramp jump.,Person,in,the midst,of,a ramp jump,Y,Y,Compound Noun,FALSE,3179336562.jpg,Activity,PartWhole,Locus,PartPortion
+704,Man in a suit in Grand Central station.,Man,in,a suit,in,Grand Central station,Y,X,(X p Y) p Z,FALSE,4721533619.jpg,Clothing,Setting,Possession,Locus
+705,man in striped shirt with red clown nose.,man,in,striped shirt,with,red clown nose,Y,X,X (p Y) (p Z),FALSE,4483555682.jpg,Clothing,Attribute,Possession,Possession
+706,View of the historic area of a European city.,View,of,the historic area,of,a European city,N,Commonsense Transitive,,FALSE,4888243690.jpg,Display,Setting,Topic,Locus
+707,Photo of a ghetto in a poor country.,Photo,of,a ghetto,in,a poor country,Y,Y,X p (Y p Z),FALSE,4969473643.jpg,Display,Setting,Topic,Locus
+708,Buildings on a city street with a colorful collage.,Buildings,on,a city street,with,a colorful collage,N,Commonsense Transitive,Not Sure,TRUE,4958488278.jpg,Setting,Attribute,Locus,Characteristic
+709,People in a shopping center in an Asian city.,People,in,a shopping center,in,an Asian city,N,Commonsense Transitive,,FALSE,4690243307.jpg,Setting,Setting,Locus,Locus
+710,People in a bedroom with a bunk bed.,People,in,a bedroom,with,a bunk bed,N,Commonsense Transitive,,FALSE,390900476.jpg,Setting,Landmark,Locus,Characteristic
+711,Woman in long skirt in a town square.,Woman,in,long skirt,in,a town square,Y,X,(X p Y) p Z,FALSE,299676757.jpg,Clothing,Setting,Possession,Locus
+712,Man in a canoe on a still lake.,Man,in,a canoe,on,a still lake,N,Commonsense Transitive,,FALSE,229951087.jpg,Activity,Setting,Locus,Locus
+713,Woman with blue hair at a large gathering.,Woman,with,blue hair,at,a large gathering,Y,X,(X p Y) p Z,FALSE,4738942164.jpg,Attribute,Setting,Possession,Locus
+714,People on the street at a block party.,People,on,the street,at,a block party,N,Commonsense Transitive,,FALSE,4775810124.jpg,Setting,Activity,Locus,Locus
+715,Kids on a ride at an amusement park.,Kids,on,a ride,at,an amusement park,N,Commonsense Transitive,,FALSE,4781019036.jpg,Vessel,Setting,Locus,Locus
+716,A group of people at a Domestic Violence Awareness show.,A group,of,people,at,a Domestic Violence Awareness show,N,Group of Things,(X p Y) p Z,FALSE,3639005388.jpg,Group,Activity,QuantityItem,Locus
+717,"A skateboarder in the air at a big, outdoor ramp.",A skateboarder,in,the air,at,"a big , outdoor ramp",N,Commonsense Transitive,,FALSE,2944362789.jpg,Spatial,Landmark,Locus,Locus
+718,"Young girls at a pool on a bright, sunny day.",Young girls,at,a pool,on,"a bright , sunny day",N,Commonsense Transitive,,FALSE,4700843895.jpg,Setting,Temporal,Locus,Temporal
+719,People in costume at a renaissance fair.,People,in,costume,at,a renaissance fair,Y,X,,FALSE,1282392036.jpg,Clothing,Activity,Possession,Locus
+720,Two men on the beach with two black and white dogs.,Two men,on,the beach,with,two black and white dogs,Y,X,X (p Y) (p Z),TRUE,4905057832.jpg,Setting,Participant,Locus,Ancillary
+721,Group of people in a busy Asian city street.,Group,of,people,in,a busy Asian city street,N,Group of Things,(X p Y) p Z,FALSE,124523773.jpg,Group,Setting,QuantityItem,Locus
+722,Travelers with briefcases on a busy street.,Travelers,with,briefcases,on,a busy street,Y,X,(X p Y) p Z,FALSE,4805896271.jpg,Attribute,Setting,Possession,Locus
+723,People on swings in a city park.,People,on,swings,in,a city park,N,Commonsense Transitive,,FALSE,4516347697.jpg,Vessel,Setting,Locus,Locus
+724,Crowd of people at a formal event.,Crowd,of,people,at,a formal event,N,Group of Things,(X p Y) p Z,FALSE,3517466790.jpg,Group,Activity,QuantityItem,Locus
+725,A man in the window of a red big rig truck.,A man,in,the window,of,a red big rig truck,Y,Y,X p (Y p Z),FALSE,1364031423.jpg,Landmark,PartWhole,Locus,PartPortion
+726,Group of people on a brick plaza.,Group,of,people,on,a brick plaza,N,Group of Things,(X p Y) p Z,FALSE,300577374.jpg,Group,Setting,QuantityItem,Locus
+727,Group of men at a business meeting.,Group,of,men,at,a business meeting,N,Group of Things,(X p Y) p Z,FALSE,4325279339.jpg,Group,Activity,QuantityItem,Locus
+728,Gathering of people on a cold day.,Gathering,of,people,on,a cold day,N,Group of Things,(X p Y) p Z,FALSE,137430967.jpg,Group,Temporal,QuantityItem,Temporal
+729,Man at bar with a green drink.,Man,at,bar,with,a green drink,Y,X,,TRUE,2767646251.jpg,Setting,Attribute,Locus,Possession
